@@ -9,7 +9,7 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
   <div>
     <p class="hero-kicker"><span class="nw">Gesundheitsökonom</span> · <span class="nw">Public-Health-Forscher</span> · <span class="nw">Physiotherapeut</span></p>
     <h1 class="hero-name">Dr. Alexander Philipp Schurz<span class="postnominals">, MPH, PT</span></h1>
-    <p class="hero-role">Projektmanager und Dozent<br>
+    <p class="hero-role">Wissenschaftlicher Projektleiter und Dozent<br>
     Winterthurer Institut für Gesundheitsökonomie (WIG)<br>
     Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)</p>
 ```
@@ -26,9 +26,12 @@ Wissenschaftliche Projektleitung des Nationalen Qualitätsentwicklungsprogramms 
 
 Der Forschungsschwerpunkt liegt auf der gesundheitsökonomischen Evaluation von Interventionen bei muskuloskelettalen Erkrankungen.
 Dazu gehören studienbasierte Kosten-Nutzwert-Analysen, Krankheitskostenstudien, systematische Übersichtsarbeiten und ein Discrete-Choice-Experiment.
+
 Die [Dissertation](assets/PhD_thesis_Schurz_2026.pdf) an der Vrije Universiteit Brussel (2022–2026) untersuchte gesundheitsökonomische Aspekte von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
 Sie war in die [Back Pain Overweight Obesity Weight Loss Studie (BO2WL)](https://www.bfh.ch/de/forschung/referenzprojekte/intervention-bei-uebergewicht/) eingebettet, eine internationale randomisierte kontrollierte Studie in der Schweiz und in Belgien.
+
 Weitere Arbeitsfelder sind Projektmanagement und Management im Gesundheitswesen.
+
 Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 
 ```{=html}
@@ -67,7 +70,7 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 <h2>Berufliche Stationen</h2>
 <ul class="timeline">
   <li class="now"><div class="tl-when">Seit 2026</div>
-      <div class="tl-what">Projektmanager und Dozent</div>
+      <div class="tl-what">Wissenschaftlicher Projektleiter und Dozent</div>
       <div class="tl-where">Winterthurer Institut für Gesundheitsökonomie, ZHAW</div>
       <div class="tl-logos"><img src="assets/logos/zhaw.png" alt="ZHAW"></div></li>
   <li><div class="tl-when">2024–2026</div>

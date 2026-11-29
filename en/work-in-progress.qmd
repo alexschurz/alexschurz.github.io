@@ -12,7 +12,7 @@ Current projects and analyses that have not yet been published.
   <div class="project-logos"><img src="assets/logos/physioswiss.svg" alt="Physioswiss"><img src="assets/logos/zhaw.png" alt="ZHAW"></div>
   <h3>National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT)</h3>
   <dl class="facts">
-    <dt>Role</dt><dd>Project manager and scientific project lead, ZHAW Winterthur Institute of Health Economics</dd>
+    <dt>Role</dt><dd>Scientific project lead, ZHAW Winterthur Institute of Health Economics</dd>
     <dt>Commissioned by</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, the Swiss association of physiotherapists</dd>
     <dt>Funding</dt><dd>Federal Quality Commission (FQC), programme period 2025–2034</dd>
     <dt>Goals</dt><dd><ul class="goals">

@@ -12,7 +12,7 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
   <div class="project-logos"><img src="assets/logos/physioswiss.svg" alt="Physioswiss"><img src="assets/logos/zhaw.png" alt="ZHAW"></div>
   <h3>Nationales Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT)</h3>
   <dl class="facts">
-    <dt>Rolle</dt><dd>Projektmanager und wissenschaftliche Projektleitung, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
+    <dt>Rolle</dt><dd>Wissenschaftliche Projektleitung, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
     <dt>Auftraggeber</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, Schweizer Physiotherapie Verband</dd>
     <dt>Finanzierung</dt><dd>Eidgenössische Qualitätskommission (EQK), Programmdauer 2025–2034</dd>
     <dt>Ziele</dt><dd><ul class="goals">

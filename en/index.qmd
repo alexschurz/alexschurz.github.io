@@ -9,7 +9,7 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
   <div>
     <p class="hero-kicker"><span class="nw">Health economist</span> · <span class="nw">Public health researcher</span> · <span class="nw">Physiotherapist</span></p>
     <h1 class="hero-name">Alexander Philipp Schurz<span class="postnominals">, PhD, MPH, PT</span></h1>
-    <p class="hero-role">Project Manager and Lecturer<br>
+    <p class="hero-role">Scientific Project Lead and Lecturer<br>
     Winterthur Institute of Health Economics (WIG)<br>
     Zurich University of Applied Sciences (ZHAW)</p>
 ```
@@ -26,9 +26,12 @@ Scientific project lead of the National Quality Development Programme in Outpati
 
 Research focuses on the health economic evaluation of interventions for musculoskeletal disorders.
 This includes trial-based cost-utility analyses, cost of illness studies, systematic reviews and a discrete choice experiment.
+
 The [PhD thesis](assets/PhD_thesis_Schurz_2026.pdf) at the Vrije Universiteit Brussel (2022–2026) examined the health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
 It was embedded in the [Back Pain Overweight Obesity Weight Loss (BO2WL) trial](https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/), an international randomised controlled trial in Switzerland and Belgium.
+
 Further areas of work are project management and healthcare management.
+
 Teaching covers applied statistics and health economic evaluation.
 
 ```{=html}
@@ -67,7 +70,7 @@ Teaching covers applied statistics and health economic evaluation.
 <h2>Positions</h2>
 <ul class="timeline">
   <li class="now"><div class="tl-when">Since 2026</div>
-      <div class="tl-what">Project Manager and Lecturer</div>
+      <div class="tl-what">Scientific Project Lead and Lecturer</div>
       <div class="tl-where">Winterthur Institute of Health Economics, ZHAW</div>
       <div class="tl-logos"><img src="assets/logos/zhaw.png" alt="ZHAW"></div></li>
   <li><div class="tl-when">2024–2026</div>

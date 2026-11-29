@@ -1,6 +1,6 @@
 {
-  "_note": "Contact links for the About page. Empty value hides the button. E-mail addresses are NOT stored here: they come from the GitHub secrets EMAIL_WORK and EMAIL_PRIVATE (build) or from data/profile.local.json (local preview, not in git).",
-  "email_work": "",
+  "_note": "Contact links for the About page. Empty value hides the button. No private e-mail address on the website or in this repo (sczx, 29.11.2026).",
+  "email_work": "sczx@zhaw.ch",
   "email_private": "",
   "orcid": "0000-0002-2818-0782",
   "linkedin": "https://www.linkedin.com/in/alexander-philipp-schurz-1475271b8/",

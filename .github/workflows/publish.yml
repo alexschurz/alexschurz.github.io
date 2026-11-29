@@ -44,8 +44,6 @@ jobs:
           version: 1.6.39
 
       - name: Build site (English and German)
-        env:
-          EMAIL_WORK: ${{ secrets.EMAIL_WORK }}
         run: python3 tools/build.py
 
       - uses: actions/upload-pages-artifact@v3
