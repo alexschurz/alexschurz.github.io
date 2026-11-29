@@ -31,7 +31,7 @@ Current projects and analyses that have not yet been published.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Analysis</span><span class="badge-period">Since 2022</span></div>
-  <div class="project-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div>
+  <div class="project-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Cost-effectiveness and cost-utility analysis of the BO2WL trial</h3>
   <dl class="facts">
     <dt>Role</dt><dd>Responsible for the health economic evaluation</dd>

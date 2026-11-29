@@ -57,7 +57,7 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc Physiotherapie</div>
       <div class="tl-where">Berner Fachhochschule (BFH)</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc Physiotherapie und Staatsexamen Physiotherapie</div>
       <div class="tl-where">Technische Hochschule Rosenheim, Deutschland</div>
@@ -74,11 +74,11 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li><div class="tl-when">2024–2026</div>
       <div class="tl-what">Wissenschaftlicher Mitarbeiter</div>
       <div class="tl-where">Berner Fachhochschule</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">Doktorand</div>
       <div class="tl-where">Berner Fachhochschule und Vrije Universiteit Brussel</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">Physiotherapeut</div>
       <div class="tl-where">Medbase Bern Zentrum und PhysioMultengut, Muri bei Bern</div>
@@ -90,12 +90,12 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 <h2>Kompetenzen</h2>
 <ul class="apps" aria-label="Software">
   <li class="app"><img src="assets/apps/r.svg" alt=""><span>R</span></li>
-  <li class="app"><img src="assets/apps/rstudio.svg" alt=""><span>RStudio</span></li>
   <li class="app"><img src="assets/apps/quarto.svg" alt=""><span>Quarto</span></li>
-  <li class="app"><img src="assets/apps/latex.svg" alt=""><span>LaTeX</span></li>
   <li class="app"><img src="assets/apps/vscode.svg" alt=""><span>VS Code</span></li>
   <li class="app"><img src="assets/apps/github.svg" alt=""><span>GitHub</span></li>
   <li class="app"><i class="bi bi-microsoft"></i><span>Microsoft Office</span></li>
+  <li class="app"><img src="assets/apps/rstudio.svg" alt=""><span>RStudio</span></li>
+  <li class="app"><img src="assets/apps/latex.svg" alt=""><span>LaTeX</span></li>
 </ul>
 <dl class="facts skills-facts">
   <dt>Sprachen</dt><dd>Deutsch (Muttersprache), Englisch (C1, Cambridge), Französisch (B1)</dd>

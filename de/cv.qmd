@@ -2,15 +2,15 @@
 title: "Lebenslauf"
 ---
 
-Der Lebenslauf ist auf Englisch. Eine deutsche Fassung steht ebenfalls als PDF bereit.
+Der Lebenslauf steht auf Deutsch und auf Englisch als PDF bereit.
 
 ```{=html}
 <div class="cv-bar">
-  <a class="hero-btn btn-primary-pill" href="assets/CV_Alexander_Schurz.pdf" download><i class="bi bi-download"></i><span>PDF Englisch</span></a>
-  <a class="hero-btn" href="assets/CV_Alexander_Schurz_de.pdf" download><i class="bi bi-download"></i><span>PDF Deutsch</span></a>
-  <a class="hero-btn" href="assets/CV_Alexander_Schurz.pdf" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i><span>In neuem Tab öffnen</span></a>
+  <a class="hero-btn btn-primary-pill" href="assets/CV_Alexander_Schurz_de.pdf" download><i class="bi bi-download"></i><span>PDF Deutsch</span></a>
+  <a class="hero-btn" href="assets/CV_Alexander_Schurz.pdf" download><i class="bi bi-download"></i><span>PDF Englisch</span></a>
+  <a class="hero-btn" href="assets/CV_Alexander_Schurz_de.pdf" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i><span>In neuem Tab öffnen</span></a>
 </div>
-<object class="cv-frame" data="assets/CV_Alexander_Schurz.pdf#pagemode=none&amp;view=FitH" type="application/pdf" aria-label="Lebenslauf (PDF)">
-  <p>Der Browser kann das PDF hier nicht anzeigen. <a href="assets/CV_Alexander_Schurz.pdf">Lebenslauf herunterladen</a>.</p>
+<object class="cv-frame" data="assets/CV_Alexander_Schurz_de.pdf#pagemode=none&amp;view=FitH" type="application/pdf" aria-label="Lebenslauf (PDF)">
+  <p>Der Browser kann das PDF hier nicht anzeigen. <a href="assets/CV_Alexander_Schurz_de.pdf">Lebenslauf herunterladen</a>.</p>
 </object>
 ```

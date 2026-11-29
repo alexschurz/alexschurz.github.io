@@ -163,7 +163,8 @@ a { text-underline-offset: .18em; }
   height: 32px; max-width: 120px; object-fit: contain;
   background: #fff; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--line);
 }
-.tl-logos img[src*="unibe"], .tl-logos img[src*="zhaw"] { height: 44px; }
+.tl-logos img[src*="unibe"], .tl-logos img[src*="zhaw"], .tl-logos img[src*="bfh"] { height: 44px; max-width: 130px; }
+.project-logos img[src*="bfh"] { height: 40px; max-width: 140px; }
 .project-logos img[src*="zhaw"] { height: 40px; }
 .project-logos { display: flex; gap: .5rem; float: right; margin: -.2rem 0 .4rem .8rem; }
 .project-logos img { height: 30px; max-width: 130px; }
