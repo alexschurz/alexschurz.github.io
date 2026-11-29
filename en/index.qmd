@@ -12,7 +12,7 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
     <p class="hero-role">Project Manager and Lecturer<br>
     Winterthur Institute of Health Economics (WIG)<br>
     Zurich University of Applied Sciences (ZHAW)</p>
-    <p class="hero-claim">Focus: health economic evaluation and quality development in outpatient care in Switzerland</p>
+    <p class="hero-claim">Focus: national quality development programme in outpatient physiotherapy in Switzerland and health economic evaluations</p>
 ```
 {{< include _links.html >}}
 ```{=html}
@@ -25,11 +25,9 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 ## About
 
 [Health economist and physiotherapist.
-Project manager and lecturer at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW).
-Project manager in the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
+Project manager and lecturer at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW), within the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
 
-Research focuses on the health economic evaluation of interventions for musculoskeletal disorders.
-This includes trial-based cost-utility analyses, cost of illness studies, systematic reviews and a discrete choice experiment.
+Research focuses on healthcare management, health economic evaluations, discrete choice experiments and lifestyle interventions.
 
 The [PhD thesis](assets/PhD_thesis_Schurz_2026.pdf) at the Vrije Universiteit Brussel (2022–2026) examined the health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
 It was embedded in the [Back Pain Overweight Obesity Weight Loss (BO2WL) trial](https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/), an international randomised controlled trial in Switzerland and Belgium.
@@ -42,14 +40,10 @@ Teaching covers applied statistics and health economic evaluation.
 
 ```{=html}
 <div class="expertise">
-  <article class="exp"><i class="bi bi-kanban"></i><h3>Project and programme management</h3>
-    <p>Project manager in NP-QuePT, a national quality development programme in outpatient physiotherapy (2025–2034), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC). Earlier project coordinator for digitalisation at Medbase Bern Zentrum.</p></article>
-  <article class="exp"><i class="bi bi-graph-up-arrow"></i><h3>Health economics and HTA</h3>
-    <p>Trial-based cost-effectiveness and cost-utility analyses, cost of illness studies, a discrete choice experiment on patient preferences and systematic reviews of economic evaluations. Such analyses form the basis of health technology assessment (HTA) and reimbursement decisions.</p></article>
-  <article class="exp"><i class="bi bi-clipboard2-pulse"></i><h3>Quality measurement and reporting</h3>
-    <p>Quality indicators, a dashboard for monitoring and reporting and quality development measures for outpatient physiotherapy (NP-QuePT). Analyses of survey data, for example the Swiss Health Survey 2022.</p></article>
-  <article class="exp"><i class="bi bi-heart-pulse"></i><h3>Clinical practice</h3>
-    <p>Physiotherapist in outpatient practice from 2019 to 2022 (Medbase Bern Zentrum, PhysioMultengut), mainly treating patients in orthopaedics and sports medicine.</p></article>
+  <article class="exp"><i class="bi bi-kanban" aria-hidden="true"></i><h3>Project management</h3><p>National quality programme NP-QuePT. Digitalisation project at Medbase.</p></article>
+  <article class="exp"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><h3>Health economics and HTA</h3><p>Cost-utility analyses, cost of illness, discrete choice experiments.</p></article>
+  <article class="exp"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><h3>Quality measurement</h3><p>Quality indicators, dashboards, quality development measures.</p></article>
+  <article class="exp"><i class="bi bi-heart-pulse" aria-hidden="true"></i><h3>Clinical practice</h3><p>Physiotherapist in orthopaedics and sports medicine, 2019–2022.</p></article>
 </div>
 ```
 

@@ -180,13 +180,18 @@ a { text-underline-offset: .18em; }
 .metric:first-child { border-left: 0; }
 .metric-num { display: block; font-family: $headings-font-family; font-size: 1.75rem; font-weight: 600; color: var(--accent); line-height: 1.15; }
 .metric-lab { display: block; font-size: .82rem; color: var(--muted); margin-top: .2rem; line-height: 1.3; }
-.expertise { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 1.4rem; }
+.expertise { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin: 1rem 0 1.4rem; }
 .exp {
-  background: var(--card); border: 1px solid var(--line); border-radius: .9rem; padding: 1.1rem 1.2rem;
-  border-top: 3px solid var(--accent);
-  h3 { font-size: 1.08rem; margin: .5rem 0 .4rem; }
-  p { font-size: .93rem; margin: 0; color: var(--ink); }
-  > .bi { font-size: 1.5rem; color: var(--accent-2); }
+  background: var(--card); border: 1px solid var(--line); border-radius: .9rem; padding: 1.1rem .9rem 1rem;
+  text-align: center; transition: transform .15s, box-shadow .15s;
+  &:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  > .bi {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 3.2rem; height: 3.2rem; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-size: 1.55rem;
+  }
+  h3 { font-size: 1rem; margin: .7rem 0 .35rem; hyphens: manual; overflow-wrap: normal; }
+  p { font-size: .85rem; margin: 0; color: var(--muted); line-height: 1.45; }
 }
 
 // ---------- Skills ----------
@@ -264,6 +269,8 @@ body.quarto-dark .app img[src*="github"] { filter: invert(1); }
   font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
   color: var(--accent-2); margin-left: .3rem;
 }
+.pub-brief { font-size: .9rem; margin-top: .45rem; padding: .45rem .7rem; background: var(--accent-soft); border-radius: .5rem; line-height: 1.5; }
+.pub-brief-lab { font-weight: 700; color: var(--accent); margin-right: .25rem; }
 .pub-meta { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .55rem; }
 .pub-tag {
   font-size: .72rem; padding: .12rem .55rem; border-radius: 999px;
@@ -312,7 +319,7 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
   .hero-links { justify-content: center; }
   .hero-name { font-size: 2rem; }
   .two-col { grid-template-columns: 1fr; }
-  .expertise { grid-template-columns: 1fr; }
+  .expertise { grid-template-columns: 1fr 1fr; }
   .metrics { grid-template-columns: 1fr 1fr; }
   .metric:nth-child(3) { border-left: 0; }
   .metric:nth-child(n+3) { border-top: 1px solid var(--line); }

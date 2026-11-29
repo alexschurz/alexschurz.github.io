@@ -81,6 +81,13 @@ def tags_html(tags, lang):
     return "".join(f'<span class="pub-tag">{esc(n)}</span>' for n in names)
 
 
+def brief(entry, lang):
+    if not entry or not entry.get(lang):
+        return ""
+    label = "In brief" if lang == "en" else "In Kürze"
+    return f'<div class="pub-brief"><span class="pub-brief-lab">{label}</span> {esc(entry[lang])}</div>'
+
+
 def publications(lang):
     t = T[lang]
     pubmed = json.loads((ROOT / "data" / "pubmed.json").read_text())
@@ -88,6 +95,8 @@ def publications(lang):
     titles = " | ".join(p["title"].lower() for p in pubmed)
     extra = [m for m in manual["peer_reviewed"] if m["match"].lower() not in titles]
 
+    sumfile = ROOT / "data" / "summaries.json"
+    summaries = json.loads(sumfile.read_text()) if sumfile.exists() else {}
     entries = []  # (year, sortkey, html)
     for m in extra:
         body = (f'<div class="pub-title">{esc(m["title"])}</div>'
@@ -107,6 +116,7 @@ def publications(lang):
         body = (f'<div class="pub-title"><a href="{esc(link)}" target="_blank" rel="noopener">{esc(p["title"])}</a></div>'
                 f'<div class="pub-authors">{authors_html(p["authors"])}</div>'
                 f'<div class="pub-venue">{venue_pubmed(p)}</div>'
+                f'{brief(summaries.get(p["pmid"]), lang)}'
                 f'<div class="pub-meta">{tags_html(p["types"], lang)}{"".join(links)}</div>')
         entries.append((p["year"], (p["month"], p["pmid"]), body))
     entries.sort(key=lambda e: (e[0], e[1]), reverse=True)
@@ -192,9 +202,9 @@ def metrics(lang):
     f = sum(1 for p in pubmed if p["authors"] and ME.match(p["authors"][0]))
     items = {
         "en": [(str(n), "peer-reviewed articles"), (str(f), "as first author"),
-               ("2025–2034", "national quality programme NP-QuePT"), ("4", "Master's theses supervised")],
+               ("3", "oral presentations at conferences"), ("7", "Master's theses supervised (3 ongoing, 4 completed)")],
         "de": [(str(n), "peer-reviewte Artikel"), (str(f), "als Erstautor"),
-               ("2025–2034", "nationales Qualitätsprogramm NP-QuePT"), ("4", "betreute Masterarbeiten")],
+               ("3", "Vorträge an Kongressen"), ("7", "betreute Masterarbeiten (3 laufend, 4 abgeschlossen)")],
     }[lang]
     cells = "".join(f'<div class="metric"><span class="metric-num">{esc(a)}</span><span class="metric-lab">{esc(b)}</span></div>' for a, b in items)
     return f'<div class="metrics">{cells}</div>'

@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -37,6 +38,19 @@ jobs:
             git add data/
             git commit -m "Publications: weekly PubMed update"
             git push
+          fi
+
+      - name: Report articles without a short summary (GitHub issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/check_summaries.py --issue
+          if [ -f issue.md ]; then
+            title="$(cat issue_title.txt)"
+            if ! gh issue list --state open --search "in:title \"$title\"" --json title --jq '.[].title' | grep -qxF "$title"; then
+              gh issue create --title "$title" --body-file issue.md
+            fi
+            rm -f issue.md issue_title.txt
           fi
 
       - uses: quarto-dev/quarto-actions/setup@v2

@@ -12,7 +12,7 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
     <p class="hero-role">Projektmanager und Dozent<br>
     Winterthurer Institut für Gesundheitsökonomie (WIG)<br>
     Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)</p>
-    <p class="hero-claim">Schwerpunkt: gesundheitsökonomische Evaluation und Qualitätsentwicklung in der ambulanten Versorgung der Schweiz</p>
+    <p class="hero-claim">Schwerpunkt: nationales Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie der Schweiz und gesundheitsökonomische Evaluationen</p>
 ```
 {{< include _links.html >}}
 ```{=html}
@@ -25,11 +25,9 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
 ## Profil
 
 [Gesundheitsökonom und Physiotherapeut.
-Projektmanager und Dozent am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW.
-Projektmanager im Nationalen Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK).]{.lead-text}
+Projektmanager und Dozent am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW, tätig im Nationalen Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK).]{.lead-text}
 
-Der Forschungsschwerpunkt liegt auf der gesundheitsökonomischen Evaluation von Interventionen bei muskuloskelettalen Erkrankungen.
-Dazu gehören studienbasierte Kosten-Nutzwert-Analysen, Krankheitskostenstudien, systematische Übersichtsarbeiten und ein Discrete-Choice-Experiment.
+Die Forschungsschwerpunkte sind Management im Gesundheitswesen, gesundheitsökonomische Evaluationen, Discrete-Choice-Experimente und Lebensstilinterventionen.
 
 Die [Dissertation](assets/PhD_thesis_Schurz_2026.pdf) an der Vrije Universiteit Brussel (2022–2026) untersuchte gesundheitsökonomische Aspekte von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
 Sie war in die [Back Pain Overweight Obesity Weight Loss Studie (BO2WL)](https://www.bfh.ch/de/forschung/referenzprojekte/intervention-bei-uebergewicht/) eingebettet, eine internationale randomisierte kontrollierte Studie in der Schweiz und in Belgien.
@@ -42,14 +40,10 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 
 ```{=html}
 <div class="expertise">
-  <article class="exp"><i class="bi bi-kanban"></i><h3>Projekt- und Programmleitung</h3>
-    <p>Projektmanager im NP-QuePT, einem nationalen Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (2025–2034) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK). Zuvor Projektkoordination Digitalisierung bei Medbase Bern Zentrum.</p></article>
-  <article class="exp"><i class="bi bi-graph-up-arrow"></i><h3>Gesundheitsökonomie und HTA</h3>
-    <p>Studienbasierte Kosten-Effektivitäts- und Kosten-Nutzwert-Analysen, Krankheitskostenstudien, ein Discrete-Choice-Experiment zu Präferenzen von Patientinnen und Patienten sowie systematische Übersichten zu ökonomischen Evaluationen. Solche Analysen sind die Grundlage von Health Technology Assessments (HTA) und Vergütungsentscheiden, etwa bei der Prüfung der WZW-Kriterien.</p></article>
-  <article class="exp"><i class="bi bi-clipboard2-pulse"></i><h3>Qualitätsmessung und Berichterstattung</h3>
-    <p>Qualitätsindikatoren, ein Dashboard für Monitoring und Berichterstattung und Qualitätsentwicklungsmassnahmen für die ambulante Physiotherapie (NP-QuePT). Auswertungen von Befragungsdaten, zum Beispiel der Schweizerischen Gesundheitsbefragung 2022.</p></article>
-  <article class="exp"><i class="bi bi-heart-pulse"></i><h3>Klinische Praxis</h3>
-    <p>Physiotherapeut in ambulanten Praxen von 2019 bis 2022 (Medbase Bern Zentrum, PhysioMultengut), vor allem in der Behandlung orthopädischer und sportmedizinischer Patientinnen und Patienten.</p></article>
+  <article class="exp"><i class="bi bi-kanban" aria-hidden="true"></i><h3>Projektmanagement</h3><p>Nationales Qualitätsprogramm NP-QuePT. Digitalisierungsprojekt bei Medbase.</p></article>
+  <article class="exp"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><h3>Gesundheitsökonomie und HTA</h3><p>Kosten-Nutzwert-Analysen, Krankheitskosten, Discrete-Choice-Experimente.</p></article>
+  <article class="exp"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><h3>Qualitätsmessung</h3><p>Qualitätsindikatoren, Dashboards, Qualitätsentwicklungsmassnahmen.</p></article>
+  <article class="exp"><i class="bi bi-heart-pulse" aria-hidden="true"></i><h3>Klinische Praxis</h3><p>Physiotherapeut in Orthopädie und Sportmedizin, 2019–2022.</p></article>
 </div>
 ```
 

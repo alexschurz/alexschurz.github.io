@@ -10,3 +10,5 @@ __pycache__/
 */_wip_*.html
 data/profile.local.json
 */_metrics.html
+issue.md
+issue_title.txt
