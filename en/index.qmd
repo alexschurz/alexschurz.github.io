@@ -6,7 +6,7 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 <section class="hero">
   <img class="hero-photo" src="assets/profile.jpg" alt="Portrait of Alexander Schurz">
   <div>
-    <p class="hero-kicker">Health economist · Physiotherapist</p>
+    <p class="hero-kicker"><span class="nw">Health economist</span> · <span class="nw">Public health researcher</span> · <span class="nw">Physiotherapist</span></p>
     <h1 class="hero-name">Dr Alexander Philipp Schurz</h1>
     <p class="hero-role">Project Manager and Lecturer<br>
     Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW)</p>

@@ -149,15 +149,15 @@ def links(lang):
     p = json.loads((ROOT / "data" / "profile.json").read_text())
     b = []
 
-    def mail(addr, label):
+    def mail(addr, label, icon):
         u, d = addr.split("@")
-        return (f'<a class="hero-btn" data-u="{esc(u)}" data-d="{esc(d)}" href="#" title="{esc(label)}">'
-                f'<i class="bi bi-envelope"></i><span class="mail-text">{esc(u)} [at] {esc(d)}</span></a>')
+        return (f'<a class="hero-btn hero-icon" data-u="{esc(u)}" data-d="{esc(d)}" href="#" '
+                f'title="{esc(label)}" aria-label="{esc(label)}"><i class="bi {icon}"></i></a>')
 
     if p.get("email_work"):
-        b.append(mail(p["email_work"], t["mail_work"]))
+        b.append(mail(p["email_work"], t["mail_work"], "bi-briefcase"))
     if p.get("email_private"):
-        b.append(mail(p["email_private"], t["mail_private"]))
+        b.append(mail(p["email_private"], t["mail_private"], "bi-envelope"))
     if p.get("orcid"):
         b.append(f'<a class="hero-btn" href="https://orcid.org/{esc(p["orcid"])}" target="_blank" rel="noopener">{ORCID_SVG}<span>ORCID</span></a>')
     if p.get("linkedin"):

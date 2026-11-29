@@ -119,6 +119,7 @@ a { text-underline-offset: .18em; }
   .bi { font-size: 1rem; }
 }
 .icon-svg { width: 1rem; height: 1rem; }
+.hero-icon { width: 2.35rem; height: 2.35rem; padding: 0; justify-content: center; .bi { font-size: 1.05rem; } }
 .btn-primary-pill {
   background: var(--accent); border-color: var(--accent); color: var(--card) !important;
   &:hover { color: var(--card) !important; filter: brightness(1.08); }
@@ -247,6 +248,7 @@ a { text-underline-offset: .18em; }
 
 // ---------- Small screens ----------
 h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+.nw { white-space: nowrap; }
 .hero-name { hyphens: manual; overflow-wrap: normal; }
 @media (max-width: 991.98px) { .navbar-title { display: none; } }
 .lang-switch-sm { margin: 0 .4rem 0 0; font-size: .72rem; a { padding: .1rem .45rem; } }
