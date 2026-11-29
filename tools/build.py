@@ -24,7 +24,7 @@ ME = re.compile(r"^Schurz A(P)?$")
 T = {
     "en": {
         "peer": "Peer-reviewed journal articles",
-        "notpeer": "Doctoral thesis and reports (not peer-reviewed)",
+        "notpeer": "Non-peer-reviewed publications", "thesis": "PhD thesis", "reports": "Reports",
         "stats": "{n} peer-reviewed articles, {f} as first author",
         "updated": "Updated automatically from PubMed, last check {d}.",
         "full": "Full text (PMC)",
@@ -35,7 +35,7 @@ T = {
     },
     "de": {
         "peer": "Peer-reviewte Zeitschriftenartikel",
-        "notpeer": "Dissertation und Berichte (ohne Peer-Review)",
+        "notpeer": "Publikationen ohne Peer-Review", "thesis": "Dissertation", "reports": "Berichte",
         "stats": "{n} peer-reviewte Artikel, davon {f} als Erstautor",
         "updated": "Automatisch aus PubMed aktualisiert, zuletzt geprüft am {d}.",
         "full": "Volltext (PMC)",
@@ -131,16 +131,22 @@ def publications(lang):
     if year is not None:
         out.append("</div></section>")
 
-    out.append(f'<h2 id="not-peer">{esc(t["notpeer"])}</h2><div class="pub-list">')
-    for m in sorted(manual["not_peer_reviewed"], key=lambda m: m["year"], reverse=True):
-        title = esc(m["title"])
-        if m.get("url"):
-            title = f'<a href="{esc(m["url"])}" target="_blank" rel="noopener">{title}</a>'
-        sub = f' <span class="pub-sub">{esc(m["subtitle"][lang])}</span>' if m.get("subtitle") else ""
-        out.append(f'<article class="pub pub-grey"><div class="pub-title">{title}</div>'
-                   f'<div class="pub-authors">{authors_html(m["authors"])}</div>'
-                   f'<div class="pub-venue">{esc(m["venue"][lang])}, {esc(m["year"])}.{sub}</div></article>')
-    out.append("</div>")
+    out.append(f'<h2 id="not-peer">{esc(t["notpeer"])}</h2>')
+    for kind, label in (("thesis", t["thesis"]), ("report", t["reports"])):
+        items = sorted((m for m in manual["not_peer_reviewed"] if m["kind"] == kind), key=lambda m: m["year"], reverse=True)
+        if not items:
+            continue
+        out.append(f'<h3 class="pub-subhead">{esc(label)}</h3><div class="pub-list">')
+        for m in items:
+            title = esc(m["title"])
+            if m.get("url"):
+                title = f'<a href="{esc(m["url"])}" target="_blank" rel="noopener">{title}</a>'
+            sub = f' <span class="pub-sub">{esc(m["subtitle"][lang])}</span>' if m.get("subtitle") else ""
+            pdf = (f'<div class="pub-meta">{pill(m["url"], "PDF")}</div>' if m.get("url", "").endswith(".pdf") else "")
+            out.append(f'<article class="pub pub-grey"><div class="pub-title">{title}</div>'
+                       f'<div class="pub-authors">{authors_html(m["authors"])}</div>'
+                       f'<div class="pub-venue">{esc(m["venue"][lang])}, {esc(m["year"])}.{sub}</div>{pdf}</article>')
+        out.append("</div>")
     return "\n".join(out)
 
 

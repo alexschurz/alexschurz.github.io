@@ -9,12 +9,18 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Laufend</span><span class="badge-period">Seit 2026</span></div>
+  <div class="project-logos"><img src="assets/logos/physioswiss.svg" alt="Physioswiss"><img src="assets/logos/zhaw.png" alt="ZHAW"></div>
   <h3>Nationales Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT)</h3>
   <dl class="facts">
     <dt>Rolle</dt><dd>Projektmanager und wissenschaftliche Projektleitung, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
-    <dt>Auftraggeber</dt><dd>Physioswiss, Schweizer Physiotherapie Verband</dd>
+    <dt>Auftraggeber</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, Schweizer Physiotherapie Verband</dd>
     <dt>Finanzierung</dt><dd>Eidgenössische Qualitätskommission (EQK), Programmdauer 2025–2034</dd>
-    <dt>Links</dt><dd><a href="https://www.zhaw.ch/de/forschung/projekt/80981" target="_blank" rel="noopener">Projektseite ZHAW</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">Programmseite der EQK</a> · <a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Pflichtenheft (PDF)</a></dd>
+    <dt>Ziele</dt><dd><ul class="goals">
+      <li><a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Qualitätsindikatoren (QI)</a> definieren</li>
+      <li><a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Dashboard für Monitoring und Berichterstattung</a> erstellen</li>
+      <li><a href="https://physioswiss.ch/qualitaet/qualitaet-in-der-physiotherapie/#was-ist-qualitaetsentwicklung" target="_blank" rel="noopener">Qualitätsentwicklungsmassnahmen</a> definieren</li>
+    </ul></dd>
+    <dt>Links</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Pflichtenheft der EQK (PDF)</a> · <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Programmseite Physioswiss</a> · <a href="https://www.zhaw.ch/de/forschung/projekt/80981" target="_blank" rel="noopener">Projektseite ZHAW</a></dd>
   </dl>
   <p>Die Eidgenössische Qualitätskommission (EQK) strebt ein Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie ausserhalb der Spitäler an, das mit den Praxispartnern entwickelt und später umgesetzt wird.
   Gemäss Pflichtenheft definiert das Programm Bereiche mit wichtigem Handlungsbedarf, darunter die fünf bis sechs wichtigsten Krankheitsbilder.
@@ -25,6 +31,7 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Auswertung</span><span class="badge-period">Seit 2022</span></div>
+  <div class="project-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Kosten-Effektivitäts- und Kosten-Nutzwert-Analyse der BO2WL-Studie</h3>
   <dl class="facts">
     <dt>Rolle</dt><dd>Verantwortlich für die gesundheitsökonomische Evaluation</dd>
@@ -49,6 +56,19 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
   <p>Die Übersichtsarbeit fasst studienbasierte Kosten-Effektivitäts- und Kosten-Nutzwert-Analysen von Lebensstilinterventionen bei Personen mit muskuloskelettalen Erkrankungen zusammen.
   Verglichen wird jeweils eine Lebensstilintervention zusätzlich zur üblichen Versorgung mit der üblichen Versorgung allein.
   Die Arbeit ist Teil der Dissertation und ergänzt die frühere Übersicht zu Interventionen zur Gewichtsreduktion (<a href="https://doi.org/10.1186/s12891-024-07861-9" target="_blank" rel="noopener">BMC Musculoskeletal Disorders 2024</a>).</p>
+</article>
+
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Angenommen</span><span class="badge-period">Swiss Medical Weekly</span></div>
+  <h3>Patients' preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain: a discrete choice experiment</h3>
+  <dl class="facts">
+    <dt>Rolle</dt><dd>Erstautor</dd>
+    <dt>Stand</dt><dd>Zur Publikation in Swiss Medical Weekly angenommen (2026)</dd>
+    <dt>Autor:innen</dt><dd><strong class="me">Schurz AP</strong>, Deliens T, Liechti M, Clijsen R, Taeymans J, Lutz N</dd>
+  </dl>
+  <p>Das Discrete-Choice-Experiment (DCE) untersuchte Präferenzen für Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen Rückenschmerzen.
+  Es ist Teil der Dissertation und des <a href="https://www.bfh.ch/de/forschung/forschungsprojekte/2024-221-697-872/" target="_blank" rel="noopener">BFH-Projekts zu Präferenzen für Lebensstiländerungen</a>.</p>
 </article>
 
 </div>

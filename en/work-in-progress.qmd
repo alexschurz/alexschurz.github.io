@@ -9,12 +9,18 @@ Current projects and analyses that have not yet been published.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Ongoing</span><span class="badge-period">Since 2026</span></div>
+  <div class="project-logos"><img src="assets/logos/physioswiss.svg" alt="Physioswiss"><img src="assets/logos/zhaw.png" alt="ZHAW"></div>
   <h3>National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT)</h3>
   <dl class="facts">
     <dt>Role</dt><dd>Project manager and scientific project lead, ZHAW Winterthur Institute of Health Economics</dd>
-    <dt>Commissioned by</dt><dd>Physioswiss, the Swiss association of physiotherapists</dd>
+    <dt>Commissioned by</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, the Swiss association of physiotherapists</dd>
     <dt>Funding</dt><dd>Federal Quality Commission (FQC), programme period 2025–2034</dd>
-    <dt>Links</dt><dd><a href="https://www.zhaw.ch/en/research/project/80981" target="_blank" rel="noopener">ZHAW project page</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">FQC programme page</a> · <a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Programme specification (PDF, in German)</a></dd>
+    <dt>Goals</dt><dd><ul class="goals">
+      <li>Define <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">quality indicators (QI)</a></li>
+      <li>Build a <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">dashboard for monitoring and reporting</a></li>
+      <li>Define <a href="https://physioswiss.ch/qualitaet/qualitaet-in-der-physiotherapie/#was-ist-qualitaetsentwicklung" target="_blank" rel="noopener">quality development measures</a></li>
+    </ul></dd>
+    <dt>Links</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">FQC programme specification (PDF, in German)</a> · <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Physioswiss programme page</a> · <a href="https://www.zhaw.ch/en/research/project/80981" target="_blank" rel="noopener">ZHAW project page</a></dd>
   </dl>
   <p>The Federal Quality Commission (FQC) aims to implement a quality development programme in outpatient physiotherapy outside hospitals, developed and later implemented together with practice partners.
   According to the FQC specification, the programme defines areas with an important need for action, including the five to six most relevant clinical conditions.
@@ -25,6 +31,7 @@ Current projects and analyses that have not yet been published.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Analysis</span><span class="badge-period">Since 2022</span></div>
+  <div class="project-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Cost-effectiveness and cost-utility analysis of the BO2WL trial</h3>
   <dl class="facts">
     <dt>Role</dt><dd>Responsible for the health economic evaluation</dd>
@@ -47,6 +54,19 @@ Current projects and analyses that have not yet been published.
   </dl>
   <p>The review summarises trial-based cost-effectiveness and cost-utility analyses of lifestyle interventions in addition to usual care, compared to usual care alone, in individuals with a musculoskeletal disorder.
   It is part of the doctoral thesis and complements the earlier review on weight reduction interventions (<a href="https://doi.org/10.1186/s12891-024-07861-9" target="_blank" rel="noopener">BMC Musculoskeletal Disorders 2024</a>).</p>
+</article>
+
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Accepted</span><span class="badge-period">Swiss Medical Weekly</span></div>
+  <h3>Patients' preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain: a discrete choice experiment</h3>
+  <dl class="facts">
+    <dt>Role</dt><dd>First author</dd>
+    <dt>Status</dt><dd>Accepted for publication in Swiss Medical Weekly (2026)</dd>
+    <dt>Authors</dt><dd><strong class="me">Schurz AP</strong>, Deliens T, Liechti M, Clijsen R, Taeymans J, Lutz N</dd>
+  </dl>
+  <p>The discrete choice experiment (DCE) examined preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain.
+  It is part of the PhD thesis and of the <a href="https://www.bfh.ch/en/research/research-projects/2024-221-697-872/" target="_blank" rel="noopener">BFH project on preferences for lifestyle changes</a>.</p>
 </article>
 
 </div>

@@ -24,22 +24,22 @@ Scientific project lead of the National Quality Development Programme in Outpati
 
 Research focuses on the health economic evaluation of interventions for musculoskeletal disorders.
 This includes trial-based cost-utility analyses, cost of illness studies, systematic reviews and a discrete choice experiment.
-The PhD thesis at the Vrije Universiteit Brussel (2022–2026) examined the health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
+The [PhD thesis](assets/PhD_thesis_Schurz_2026.pdf) at the Vrije Universiteit Brussel (2022–2026) examined the health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
 It was embedded in the [Back Pain Overweight Obesity Weight Loss (BO2WL) trial](https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/), an international randomised controlled trial in Switzerland and Belgium.
 Further areas of work are project management and healthcare management.
 Teaching covers applied statistics and health economic evaluation.
 
 ```{=html}
 <ul class="chips" aria-label="Research interests">
+  <li>Healthcare management</li>
+  <li>Quality development in physiotherapy</li>
+  <li>Project management</li>
   <li>Health economic evaluation</li>
+  <li>Discrete choice experiments</li>
+  <li>Lifestyle interventions</li>
   <li>Cost-utility analysis</li>
   <li>Cost of illness</li>
-  <li>Quality development in physiotherapy</li>
   <li>Low back pain</li>
-  <li>Lifestyle interventions</li>
-  <li>Discrete choice experiments</li>
-  <li>Project management</li>
-  <li>Healthcare management</li>
 </ul>
 
 <div class="two-col">
@@ -48,16 +48,20 @@ Teaching covers applied statistics and health economic evaluation.
 <ul class="timeline">
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">PhD in Rehabilitation Sciences and Physiotherapy</div>
-      <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgium</div></li>
+      <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgium</div>
+      <div class="tl-logos"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2023–2026</div>
       <div class="tl-what">Master of Public Health (MPH)</div>
-      <div class="tl-where">University of Bern, Switzerland</div></li>
+      <div class="tl-where">University of Bern, Switzerland</div>
+      <div class="tl-logos"><img src="assets/logos/unibe.svg" alt="University of Bern"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc in Physiotherapy</div>
-      <div class="tl-where">Bern University of Applied Sciences (BFH), Switzerland</div></li>
+      <div class="tl-where">Bern University of Applied Sciences (BFH), Switzerland</div>
+      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc in Physiotherapy and State Examination in Physiotherapy</div>
-      <div class="tl-where">Rosenheim Technical University of Applied Sciences, Germany</div></li>
+      <div class="tl-where">Rosenheim Technical University of Applied Sciences, Germany</div>
+      <div class="tl-logos"><img src="assets/logos/thro.svg" alt="TH Rosenheim"></div></li>
 </ul>
 </div>
 <div>
@@ -65,17 +69,36 @@ Teaching covers applied statistics and health economic evaluation.
 <ul class="timeline">
   <li class="now"><div class="tl-when">Since 2026</div>
       <div class="tl-what">Project Manager and Lecturer</div>
-      <div class="tl-where">Winterthur Institute of Health Economics, ZHAW</div></li>
+      <div class="tl-where">Winterthur Institute of Health Economics, ZHAW</div>
+      <div class="tl-logos"><img src="assets/logos/zhaw.png" alt="ZHAW"></div></li>
   <li><div class="tl-when">2024–2026</div>
       <div class="tl-what">Research Associate</div>
-      <div class="tl-where">Bern University of Applied Sciences</div></li>
+      <div class="tl-where">Bern University of Applied Sciences</div>
+      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">Doctoral Researcher</div>
-      <div class="tl-where">Bern University of Applied Sciences and Vrije Universiteit Brussel</div></li>
+      <div class="tl-where">Bern University of Applied Sciences and Vrije Universiteit Brussel</div>
+      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">Physiotherapist</div>
-      <div class="tl-where">Medbase Bern Zentrum and PhysioMultengut, Muri bei Bern</div></li>
+      <div class="tl-where">Medbase Bern Zentrum and PhysioMultengut, Muri bei Bern</div>
+      <div class="tl-logos"><img src="assets/logos/medbase.svg" alt="Medbase"><img src="assets/logos/pmg.png" alt="PhysioMultengut"></div></li>
 </ul>
 </div>
 </div>
+
+<h2>Skills</h2>
+<ul class="apps" aria-label="Software">
+  <li class="app"><img src="assets/apps/r.svg" alt=""><span>R</span></li>
+  <li class="app"><img src="assets/apps/rstudio.svg" alt=""><span>RStudio</span></li>
+  <li class="app"><img src="assets/apps/quarto.svg" alt=""><span>Quarto</span></li>
+  <li class="app"><img src="assets/apps/latex.svg" alt=""><span>LaTeX</span></li>
+  <li class="app"><img src="assets/apps/vscode.svg" alt=""><span>VS Code</span></li>
+  <li class="app"><img src="assets/apps/github.svg" alt=""><span>GitHub</span></li>
+  <li class="app"><i class="bi bi-microsoft"></i><span>Microsoft Office</span></li>
+</ul>
+<dl class="facts skills-facts">
+  <dt>Languages</dt><dd>German (native), English (C1, Cambridge), French (B1)</dd>
+  <dt>Research compliance</dt><dd>Good Clinical Practice (GCP), basic and advanced training</dd>
+</dl>
 ```

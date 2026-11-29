@@ -34,3 +34,9 @@ Settings → Pages → Source: «GitHub Actions».
 
 No personal data beyond professional contact details: no phone number, no postal address, no birth date.
 Fonts are system fonts; the site loads nothing from Google.
+
+## Logos and icons
+
+- `shared/logo.svg` (also favicon): monogram «APS» from the font Great Vibes (SIL Open Font License), converted to paths.
+- `shared/logos/`: logos of employers and universities, from their official websites. No EQK logo: the federal administration logo may not be used by private persons.
+- `shared/apps/`: software icons from Devicon (MIT) and Simple Icons (CC0); Microsoft Office via Bootstrap Icons.

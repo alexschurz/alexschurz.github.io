@@ -24,22 +24,22 @@ Wissenschaftliche Projektleitung des Nationalen Qualitätsentwicklungsprogramms 
 
 Der Forschungsschwerpunkt liegt auf der gesundheitsökonomischen Evaluation von Interventionen bei muskuloskelettalen Erkrankungen.
 Dazu gehören studienbasierte Kosten-Nutzwert-Analysen, Krankheitskostenstudien, systematische Übersichtsarbeiten und ein Discrete-Choice-Experiment.
-Die Dissertation an der Vrije Universiteit Brussel (2022–2026) untersuchte gesundheitsökonomische Aspekte von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
+Die [Dissertation](assets/PhD_thesis_Schurz_2026.pdf) an der Vrije Universiteit Brussel (2022–2026) untersuchte gesundheitsökonomische Aspekte von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
 Sie war in die [Back Pain Overweight Obesity Weight Loss Studie (BO2WL)](https://www.bfh.ch/de/forschung/referenzprojekte/intervention-bei-uebergewicht/) eingebettet, eine internationale randomisierte kontrollierte Studie in der Schweiz und in Belgien.
 Weitere Arbeitsfelder sind Projektmanagement und Management im Gesundheitswesen.
 Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 
 ```{=html}
 <ul class="chips" aria-label="Forschungsschwerpunkte">
+  <li>Management im Gesundheitswesen</li>
+  <li>Qualitätsentwicklung in der Physiotherapie</li>
+  <li>Projektmanagement</li>
   <li>Gesundheitsökonomische Evaluation</li>
+  <li>Discrete-Choice-Experimente</li>
+  <li>Lebensstilinterventionen</li>
   <li>Kosten-Nutzwert-Analyse</li>
   <li>Krankheitskosten</li>
-  <li>Qualitätsentwicklung in der Physiotherapie</li>
   <li>Rückenschmerzen</li>
-  <li>Lebensstilinterventionen</li>
-  <li>Discrete-Choice-Experimente</li>
-  <li>Projektmanagement</li>
-  <li>Management im Gesundheitswesen</li>
 </ul>
 
 <div class="two-col">
@@ -48,16 +48,20 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 <ul class="timeline">
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">PhD in Rehabilitation Sciences and Physiotherapy</div>
-      <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgien</div></li>
+      <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgien</div>
+      <div class="tl-logos"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2023–2026</div>
       <div class="tl-what">Master of Public Health (MPH)</div>
-      <div class="tl-where">Universität Bern</div></li>
+      <div class="tl-where">Universität Bern</div>
+      <div class="tl-logos"><img src="assets/logos/unibe.svg" alt="University of Bern"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc Physiotherapie</div>
-      <div class="tl-where">Berner Fachhochschule (BFH)</div></li>
+      <div class="tl-where">Berner Fachhochschule (BFH)</div>
+      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc Physiotherapie und Staatsexamen Physiotherapie</div>
-      <div class="tl-where">Technische Hochschule Rosenheim, Deutschland</div></li>
+      <div class="tl-where">Technische Hochschule Rosenheim, Deutschland</div>
+      <div class="tl-logos"><img src="assets/logos/thro.svg" alt="TH Rosenheim"></div></li>
 </ul>
 </div>
 <div>
@@ -65,17 +69,36 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 <ul class="timeline">
   <li class="now"><div class="tl-when">Seit 2026</div>
       <div class="tl-what">Projektmanager und Dozent</div>
-      <div class="tl-where">Winterthurer Institut für Gesundheitsökonomie, ZHAW</div></li>
+      <div class="tl-where">Winterthurer Institut für Gesundheitsökonomie, ZHAW</div>
+      <div class="tl-logos"><img src="assets/logos/zhaw.png" alt="ZHAW"></div></li>
   <li><div class="tl-when">2024–2026</div>
       <div class="tl-what">Wissenschaftlicher Mitarbeiter</div>
-      <div class="tl-where">Berner Fachhochschule</div></li>
+      <div class="tl-where">Berner Fachhochschule</div>
+      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">Doktorand</div>
-      <div class="tl-where">Berner Fachhochschule und Vrije Universiteit Brussel</div></li>
+      <div class="tl-where">Berner Fachhochschule und Vrije Universiteit Brussel</div>
+      <div class="tl-logos"><img src="assets/logos/bfh.svg" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">Physiotherapeut</div>
-      <div class="tl-where">Medbase Bern Zentrum und PhysioMultengut, Muri bei Bern</div></li>
+      <div class="tl-where">Medbase Bern Zentrum und PhysioMultengut, Muri bei Bern</div>
+      <div class="tl-logos"><img src="assets/logos/medbase.svg" alt="Medbase"><img src="assets/logos/pmg.png" alt="PhysioMultengut"></div></li>
 </ul>
 </div>
 </div>
+
+<h2>Kompetenzen</h2>
+<ul class="apps" aria-label="Software">
+  <li class="app"><img src="assets/apps/r.svg" alt=""><span>R</span></li>
+  <li class="app"><img src="assets/apps/rstudio.svg" alt=""><span>RStudio</span></li>
+  <li class="app"><img src="assets/apps/quarto.svg" alt=""><span>Quarto</span></li>
+  <li class="app"><img src="assets/apps/latex.svg" alt=""><span>LaTeX</span></li>
+  <li class="app"><img src="assets/apps/vscode.svg" alt=""><span>VS Code</span></li>
+  <li class="app"><img src="assets/apps/github.svg" alt=""><span>GitHub</span></li>
+  <li class="app"><i class="bi bi-microsoft"></i><span>Microsoft Office</span></li>
+</ul>
+<dl class="facts skills-facts">
+  <dt>Sprachen</dt><dd>Deutsch (Muttersprache), Englisch (C1, Cambridge), Französisch (B1)</dd>
+  <dt>Forschungsethik</dt><dd>Good Clinical Practice (GCP), Grund- und Aufbaukurs</dd>
+</dl>
 ```
