@@ -21,8 +21,9 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 
 ## About
 
-[Health economist and physiotherapist at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW).
-Scientific project lead of the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
+[Health economist and physiotherapist.
+Project manager and lecturer at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW).
+Project manager in the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
 
 Research focuses on the health economic evaluation of interventions for musculoskeletal disorders.
 This includes trial-based cost-utility analyses, cost of illness studies, systematic reviews and a discrete choice experiment.
