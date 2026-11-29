@@ -1,0 +1,43 @@
+# Generated layout for the en version. Shared design: ../shared/ (copied to assets/ by tools/build.py).
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - cv.qmd
+    - publications.qmd
+    - work-in-progress.qmd
+
+lang: en
+
+website:
+  title: "Alexander Schurz"
+  site-url: "https://alexschurz.github.io"
+  description: "Health economist and physiotherapist at ZHAW, Winterthur Institute of Health Economics."
+  favicon: assets/favicon.svg
+  image: assets/profile.jpg
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: "About"
+      - href: cv.qmd
+        text: "CV"
+      - href: publications.qmd
+        text: "Publications"
+      - href: work-in-progress.qmd
+        text: "Work in progress"
+  page-footer:
+    left: "© 2026 Alexander Schurz"
+    right: "Publications updated weekly from PubMed · Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: [default, assets/light.scss, assets/rules.scss]
+      dark: [default, assets/dark.scss, assets/rules.scss]
+    include-after-body: assets/site.html
+    toc: false
+    page-layout: article
+    smooth-scroll: true
+    anchor-sections: false

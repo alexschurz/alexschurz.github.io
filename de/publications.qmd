@@ -1,0 +1,8 @@
+---
+title: "Publikationen"
+---
+
+Eigener Name fett.
+Weitere Profile: [ORCID](https://orcid.org/0000-0002-2818-0782) und [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Schurz+AP%5Bau%5D&sort=date).
+
+{{< include _publications.html >}}

@@ -1,0 +1,39 @@
+---
+title: "Work in progress"
+---
+
+Current projects and analyses that have not yet been published.
+
+```{=html}
+<div class="card-grid">
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Ongoing</span><span class="badge-period">Since 2026</span></div>
+  <h3>National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT)</h3>
+  <dl class="facts">
+    <dt>Role</dt><dd>Project manager and scientific project lead, ZHAW Winterthur Institute of Health Economics</dd>
+    <dt>Commissioned by</dt><dd>physioswiss, the Swiss association of physiotherapists</dd>
+    <dt>Funding</dt><dd>Federal Quality Commission (FQC)</dd>
+  </dl>
+  <p>The programme aims to establish systematic quality development in outpatient physiotherapy in Switzerland.
+  The first phase, until mid-2027, builds the information base for later phases.
+  It covers relevant clinical conditions, quality indicators, quality management approaches, examples of best practice and the current situation in physiotherapy practices, including a national survey.
+  The ZHAW team carries out most of these work packages.</p>
+</article>
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Analysis</span><span class="badge-period">Since 2022</span></div>
+  <h3>Cost-effectiveness and cost-utility analysis of the BO2WL trial</h3>
+  <dl class="facts">
+    <dt>Role</dt><dd>Responsible for the health economic evaluation</dd>
+    <dt>Trial</dt><dd>International multicentre randomised controlled trial in Switzerland and Belgium</dd>
+    <dt>Funding</dt><dd>Swiss National Science Foundation (SNSF) and Research Foundation – Flanders (FWO)</dd>
+  </dl>
+  <p>The BO2WL trial evaluates a healthy lifestyle intervention in addition to usual care, compared to usual care alone, in individuals with overweight or obesity and chronic non-specific low back pain.
+  The trial-based economic evaluation estimates costs and quality-adjusted life years (QALYs) from a healthcare and a societal perspective (i.e., including productivity losses).
+  The analysis follows the published health economic analysis plan (<a href="https://doi.org/10.1136/bmjopen-2024-098272" target="_blank" rel="noopener">BMJ Open 2025</a>) and builds on the cost of illness analysis of the Swiss trial participants (<a href="https://doi.org/10.3389/fpubh.2025.1705891" target="_blank" rel="noopener">Frontiers in Public Health 2026</a>).
+  The cost-effectiveness and cost-utility results are being prepared for publication.</p>
+</article>
+
+</div>
+```

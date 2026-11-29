@@ -1,0 +1,13 @@
+---
+title: "Curriculum vitae"
+---
+
+```{=html}
+<div class="cv-bar">
+  <a class="hero-btn btn-primary-pill" href="assets/CV_Alexander_Schurz.pdf" download><i class="bi bi-download"></i><span>Download PDF</span></a>
+  <a class="hero-btn" href="assets/CV_Alexander_Schurz.pdf" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i><span>Open in new tab</span></a>
+</div>
+<object class="cv-frame" data="assets/CV_Alexander_Schurz.pdf#pagemode=none&amp;view=FitH" type="application/pdf" aria-label="Curriculum vitae (PDF)">
+  <p>Your browser cannot display the PDF here. <a href="assets/CV_Alexander_Schurz.pdf">Download the CV</a>.</p>
+</object>
+```

@@ -1,0 +1,9 @@
+_site/
+*/_site/
+*/assets/
+*/_links.html
+*/_publications.html
+*/.quarto/
+.quarto/
+.DS_Store
+__pycache__/

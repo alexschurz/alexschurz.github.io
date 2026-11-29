@@ -1,0 +1,33 @@
+{
+  "_note": "Publications that PubMed does not list (yet). An entry in peer_reviewed disappears automatically once PubMed lists an article whose title contains match.",
+  "peer_reviewed": [
+    {
+      "match": "patients' preferences for lifestyle interventions",
+      "authors": ["Schurz AP", "Deliens T", "Liechti M", "Clijsen R", "Taeymans J", "Lutz N"],
+      "title": "Patients' preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain: a discrete choice experiment",
+      "journal": "Swiss Med Wkly",
+      "year": "2026",
+      "status": {"en": "accepted", "de": "angenommen"},
+      "tags": ["dce"]
+    }
+  ],
+  "not_peer_reviewed": [
+    {
+      "kind": "thesis",
+      "authors": ["Schurz AP"],
+      "title": "Health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain",
+      "venue": {"en": "Doctoral thesis, Vrije Universiteit Brussel", "de": "Dissertation, Vrije Universiteit Brussel"},
+      "year": "2026",
+      "url": ""
+    },
+    {
+      "kind": "report",
+      "authors": ["Schurz AP", "Taeymans J", "Baur H", "Lutz N"],
+      "title": "Stellenwert der Physiotherapie bei nichtübertragbaren Krankheiten in der Schweiz: Leitlinienbasierte Empfehlungen und Kosteneffektivität",
+      "subtitle": {"en": "Final report commissioned by physioswiss, in German", "de": "Schlussbericht im Auftrag von physioswiss"},
+      "venue": {"en": "Bern University of Applied Sciences", "de": "Berner Fachhochschule"},
+      "year": "2024",
+      "url": "https://physioswiss.ch/wp-content/uploads/sites/1/physioswiss_endbericht_bfh_september_2024_de.pdf"
+    }
+  ]
+}

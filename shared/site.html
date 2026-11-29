@@ -1,0 +1,36 @@
+<script>
+// Language switch EN | DE (same page in the other language) and spam-safe e-mail links.
+(function () {
+  function init() {
+    var path = location.pathname;
+    var isDe = /\/de\/[^/]*$/.test(path);
+    var file = path.split("/").pop() || "index.html";
+    var en = isDe ? "../" + file : file;
+    var de = isDe ? file : "de/" + file;
+    var sw = document.createElement("div");
+    sw.className = "lang-switch";
+    sw.setAttribute("role", "group");
+    sw.setAttribute("aria-label", isDe ? "Sprache" : "Language");
+    sw.innerHTML =
+      '<a href="' + en + '" lang="en" hreflang="en"' + (isDe ? "" : ' class="active" aria-current="true"') + ">EN</a>" +
+      '<a href="' + de + '" lang="de" hreflang="de"' + (isDe ? ' class="active" aria-current="true"' : "") + ">DE</a>";
+    var nav = document.getElementById("navbarCollapse");
+    if (nav) { sw.classList.add("d-none", "d-lg-inline-flex"); nav.appendChild(sw); }
+    // small screens: second copy in the visible tool bar (dark mode, search), outside the collapsed menu
+    var tools = document.querySelector(".quarto-navbar-tools");
+    if (tools) {
+      var sm = sw.cloneNode(true);
+      sm.className = "lang-switch lang-switch-sm d-inline-flex d-lg-none";
+      tools.insertBefore(sm, tools.firstChild);
+    }
+    document.querySelectorAll("a[data-u]").forEach(function (a) {
+      var m = a.getAttribute("data-u") + "@" + a.getAttribute("data-d");
+      a.href = "mailto:" + m;
+      var t = a.querySelector(".mail-text");
+      if (t) t.textContent = m;
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>

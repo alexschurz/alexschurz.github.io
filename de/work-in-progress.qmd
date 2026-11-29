@@ -1,0 +1,40 @@
+---
+title: "Laufende Projekte"
+---
+
+Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
+
+```{=html}
+<div class="card-grid">
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Laufend</span><span class="badge-period">Seit 2026</span></div>
+  <h3>Nationales Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT)</h3>
+  <dl class="facts">
+    <dt>Rolle</dt><dd>Projektmanager und wissenschaftliche Projektleitung, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
+    <dt>Auftraggeber</dt><dd>physioswiss, Schweizer Physiotherapie Verband</dd>
+    <dt>Finanzierung</dt><dd>Eidgenössische Qualitätskommission (EQK)</dd>
+  </dl>
+  <p>Das Programm soll in der ambulanten Physiotherapie der Schweiz eine systematische Qualitätsentwicklung aufbauen.
+  Die erste Phase bis Mitte 2027 schafft die Wissensgrundlage für die folgenden Phasen.
+  Sie umfasst relevante Krankheitsbilder, Qualitätsindikatoren, Ansätze des Qualitätsmanagements, Beispiele guter Praxis und den Stand in den Physiotherapiepraxen, unter anderem mit einer nationalen Befragung.
+  Den grössten Teil dieser Arbeitspakete bearbeitet das Team der ZHAW.</p>
+</article>
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Auswertung</span><span class="badge-period">Seit 2022</span></div>
+  <h3>Kosten-Effektivitäts- und Kosten-Nutzwert-Analyse der BO2WL-Studie</h3>
+  <dl class="facts">
+    <dt>Rolle</dt><dd>Verantwortlich für die gesundheitsökonomische Evaluation</dd>
+    <dt>Studie</dt><dd>Internationale multizentrische randomisierte kontrollierte Studie in der Schweiz und in Belgien</dd>
+    <dt>Finanzierung</dt><dd>Schweizerischer Nationalfonds (SNF) und Research Foundation – Flanders (FWO)</dd>
+  </dl>
+  <p>Die BO2WL-Studie prüft eine Lebensstilintervention zusätzlich zur üblichen Versorgung im Vergleich zur üblichen Versorgung allein, bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
+  Die studienbasierte Evaluation schätzt Kosten und qualitätsadjustierte Lebensjahre (QALY) aus Sicht des Gesundheitswesens und aus gesellschaftlicher Perspektive, also unter Einbezug der Produktivitätsverluste.
+  Die Analyse folgt dem publizierten gesundheitsökonomischen Analyseplan (<a href="https://doi.org/10.1136/bmjopen-2024-098272" target="_blank" rel="noopener">BMJ Open 2025</a>).
+  Sie baut auf der Krankheitskostenanalyse der Schweizer Studienteilnehmenden auf (<a href="https://doi.org/10.3389/fpubh.2025.1705891" target="_blank" rel="noopener">Frontiers in Public Health 2026</a>).
+  Die Ergebnisse der Kosten-Effektivitäts- und Kosten-Nutzwert-Analyse werden für die Publikation vorbereitet.</p>
+</article>
+
+</div>
+```
