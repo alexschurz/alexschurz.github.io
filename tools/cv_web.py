@@ -3,7 +3,8 @@
 
     python3 tools/cv_web.py [path/to/sczx-personal/CV]
 
-Writes shared/CV_Alexander_Schurz.pdf (English) and shared/CV_Alexander_Schurz_de.pdf.
+Writes shared/CV_Alexander_Schurz.pdf (English) and shared/CV_Alexander_Schurz_de.pdf,
+without phone number and without the ZHAW logo in the header.
 Run locally after a CV update in sczx-personal, then commit the PDFs.
 Needs Quarto with TinyTeX (xelatex).
 """
@@ -31,6 +32,13 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp) / "CV"
         shutil.copytree(SRC, work, ignore=shutil.ignore_patterns("*.pdf"))
+        # web version without the ZHAW logo in the header (sczx, 29.11.2026); the CV for proposals keeps it
+        pre = work / "_tools" / "cv-preamble.tex"
+        t = pre.read_text()
+        logo = "\\includegraphics[height=1.05cm]{_tools/logo_zhaw_wig.png}"
+        if logo not in t:
+            sys.exit("Stop: ZHAW logo line not found in cv-preamble.tex; check tools/cv_web.py.")
+        pre.write_text(t.replace(logo, ""))
         for qmd, out in JOBS.items():
             f = work / qmd
             lines = f.read_text().splitlines()
