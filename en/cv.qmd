@@ -2,12 +2,27 @@
 title: "Curriculum vitae"
 ---
 
+Two versions: a one-page CV and the full academic CV with selected publications.
+
 ```{=html}
+<div class="cv-bar" role="tablist"><button class="hero-btn cv-tab btn-primary-pill" data-pdf="assets/CV_Alexander_Schurz_short.pdf" type="button">CV (1 page)</button><button class="hero-btn cv-tab" data-pdf="assets/CV_Alexander_Schurz.pdf" type="button">Academic CV</button></div>
 <div class="cv-bar">
-  <a class="hero-btn btn-primary-pill" href="assets/CV_Alexander_Schurz.pdf" download><i class="bi bi-download"></i><span>Download PDF</span></a>
-  <a class="hero-btn" href="assets/CV_Alexander_Schurz.pdf" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i><span>Open in new tab</span></a>
+  <a class="hero-btn" id="cv-dl" href="assets/CV_Alexander_Schurz_short.pdf" download><i class="bi bi-download"></i><span>Download</span></a>
+  <a class="hero-btn" id="cv-open" href="assets/CV_Alexander_Schurz_short.pdf" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i><span>Open in new tab</span></a>
 </div>
-<object class="cv-frame" data="assets/CV_Alexander_Schurz.pdf#pagemode=none&amp;view=FitH" type="application/pdf" aria-label="Curriculum vitae (PDF)">
-  <p>Your browser cannot display the PDF here. <a href="assets/CV_Alexander_Schurz.pdf">Download the CV</a>.</p>
+<object class="cv-frame" id="cv-frame" data="assets/CV_Alexander_Schurz_short.pdf#pagemode=none&amp;view=FitH" type="application/pdf" aria-label="Curriculum vitae (PDF)">
+  <p>Your browser cannot display the PDF here. <a href="assets/CV_Alexander_Schurz_short.pdf">PDF</a></p>
 </object>
+<script>
+document.querySelectorAll(".cv-tab").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var f = b.getAttribute("data-pdf");
+    document.querySelectorAll(".cv-tab").forEach(function (x) { x.classList.remove("btn-primary-pill"); });
+    b.classList.add("btn-primary-pill");
+    var o = document.getElementById("cv-frame"), n = o.cloneNode(true);
+    n.setAttribute("data", f + "#pagemode=none&view=FitH"); o.parentNode.replaceChild(n, o);
+    document.getElementById("cv-dl").href = f; document.getElementById("cv-open").href = f;
+  });
+});
+</script>
 ```

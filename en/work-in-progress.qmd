@@ -1,8 +1,8 @@
 ---
-title: "Work in progress"
+title: "Projects"
 ---
 
-Current projects and analyses that have not yet been published.
+Current projects and articles that are not yet published.
 
 ```{=html}
 <div class="card-grid">
@@ -12,6 +12,7 @@ Current projects and analyses that have not yet been published.
   <div class="project-logos"><img src="assets/logos/physioswiss.svg" alt="Physioswiss"><img src="assets/logos/zhaw.png" alt="ZHAW"></div>
   <h3>National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT)</h3>
   <dl class="facts">
+    <dt>Context</dt><dd>Outpatient physiotherapy outside hospitals has had no systematic national quality development programme.</dd>
     <dt>Role</dt><dd>Project manager, ZHAW Winterthur Institute of Health Economics</dd>
     <dt>Commissioned by</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, the Swiss association of physiotherapists</dd>
     <dt>Funding</dt><dd>Federal Quality Commission (FQC), programme period 2025–2034</dd>
@@ -20,6 +21,7 @@ Current projects and analyses that have not yet been published.
       <li>Build a <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">dashboard for monitoring and reporting</a></li>
       <li>Define <a href="https://physioswiss.ch/qualitaet/qualitaet-in-der-physiotherapie/#was-ist-qualitaetsentwicklung" target="_blank" rel="noopener">quality development measures</a></li>
     </ul></dd>
+    <dt>Relevance</dt><dd>According to the FQC specification, the new indicators may be included in the FQC's national quality monitoring after the programme.</dd>
     <dt>Links</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">FQC programme specification (PDF, in German)</a> · <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Physioswiss programme page</a> · <a href="https://www.zhaw.ch/en/research/project/80981" target="_blank" rel="noopener">ZHAW project page</a></dd>
   </dl>
   <p>The Federal Quality Commission (FQC) aims to implement a quality development programme in outpatient physiotherapy outside hospitals, developed and later implemented together with practice partners.
@@ -34,9 +36,11 @@ Current projects and analyses that have not yet been published.
   <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Cost-effectiveness and cost-utility analysis of the BO2WL trial</h3>
   <dl class="facts">
-    <dt>Role</dt><dd>Responsible for the health economic evaluation</dd>
+    <dt>Context</dt><dd>Evidence on the cost-effectiveness of lifestyle interventions for individuals with overweight or obesity and chronic low back pain is limited.</dd>
+    <dt>Role</dt><dd>Responsible for the health economic evaluation: analysis plan, cost of illness analysis and cost-utility analysis</dd>
     <dt>Trial</dt><dd>International multicentre randomised controlled trial in Switzerland and Belgium</dd>
     <dt>Funding</dt><dd>Swiss National Science Foundation (SNSF) and Research Foundation – Flanders (FWO)</dd>
+    <dt>Relevance</dt><dd>The results may inform reimbursement decisions and therapy guidelines in Switzerland and Belgium.</dd>
   </dl>
   <p>The <a href="https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/" target="_blank" rel="noopener">Back Pain Overweight Obesity Weight Loss (BO2WL) trial</a> evaluates a healthy lifestyle intervention in addition to usual care, compared to usual care alone, in individuals with overweight or obesity and chronic non-specific low back pain.
   The trial-based economic evaluation estimates costs and quality-adjusted life years (QALYs).

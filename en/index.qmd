@@ -1,5 +1,5 @@
 ---
-description: "Alexander Schurz, PhD, MPH, PT: health economist, public health researcher and physiotherapist at the Winterthur Institute of Health Economics (WIG), ZHAW. Publications, CV and current projects."
+description: "Alexander Schurz, PhD, MPH, PT: health economist, public health researcher and physiotherapist. Project manager at the Winterthur Institute of Health Economics (WIG), ZHAW. Health economics, HTA, quality indicators and project management."
 pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 ---
 
@@ -9,15 +9,18 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
   <div>
     <p class="hero-kicker"><span class="nw">Health economist</span> · <span class="nw">Public health researcher</span> · <span class="nw">Physiotherapist</span></p>
     <h1 class="hero-name">Alexander Philipp Schurz<span class="postnominals">, PhD, MPH, PT</span></h1>
-    <p class="hero-role">Scientific Project Lead and Lecturer<br>
+    <p class="hero-role">Project Manager and Lecturer<br>
     Winterthur Institute of Health Economics (WIG)<br>
     Zurich University of Applied Sciences (ZHAW)</p>
+    <p class="hero-claim">Focus: health economic evaluation and quality development in outpatient care in Switzerland</p>
 ```
 {{< include _links.html >}}
 ```{=html}
   </div>
 </section>
 ```
+
+{{< include _metrics.html >}}
 
 ## About
 
@@ -34,6 +37,21 @@ It was embedded in the [Back Pain Overweight Obesity Weight Loss (BO2WL) trial](
 Further areas of work are project management and healthcare management.
 
 Teaching covers applied statistics and health economic evaluation.
+
+## Expertise
+
+```{=html}
+<div class="expertise">
+  <article class="exp"><i class="bi bi-kanban"></i><h3>Project and programme management</h3>
+    <p>Project manager in NP-QuePT, a national quality development programme in outpatient physiotherapy (2025–2034), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC). Earlier project coordinator for digitalisation at Medbase Bern Zentrum.</p></article>
+  <article class="exp"><i class="bi bi-graph-up-arrow"></i><h3>Health economics and HTA</h3>
+    <p>Trial-based cost-effectiveness and cost-utility analyses, cost of illness studies, a discrete choice experiment on patient preferences and systematic reviews of economic evaluations. Such analyses form the basis of health technology assessment (HTA) and reimbursement decisions.</p></article>
+  <article class="exp"><i class="bi bi-clipboard2-pulse"></i><h3>Quality measurement and reporting</h3>
+    <p>Quality indicators, a dashboard for monitoring and reporting and quality development measures for outpatient physiotherapy (NP-QuePT). Analyses of survey data, for example the Swiss Health Survey 2022.</p></article>
+  <article class="exp"><i class="bi bi-heart-pulse"></i><h3>Clinical practice</h3>
+    <p>Physiotherapist in outpatient practice from 2019 to 2022 (Medbase Bern Zentrum, PhysioMultengut), mainly treating patients in orthopaedics and sports medicine.</p></article>
+</div>
+```
 
 ```{=html}
 <ul class="chips" aria-label="Research interests">
@@ -71,7 +89,7 @@ Teaching covers applied statistics and health economic evaluation.
 <h2>Positions</h2>
 <ul class="timeline">
   <li class="now"><div class="tl-when">Since 2026</div>
-      <div class="tl-what">Scientific Project Lead and Lecturer</div>
+      <div class="tl-what">Project Manager and Lecturer</div>
       <div class="tl-where">Winterthur Institute of Health Economics, ZHAW</div>
       <div class="tl-logos"><img src="assets/logos/zhaw.png" alt="ZHAW"></div></li>
   <li><div class="tl-when">2024–2026</div>

@@ -9,3 +9,4 @@ _site/
 __pycache__/
 */_wip_*.html
 data/profile.local.json
+*/_metrics.html

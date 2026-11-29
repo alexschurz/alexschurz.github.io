@@ -1,5 +1,5 @@
 ---
-description: "Dr. Alexander Philipp Schurz, MPH, PT: Gesundheitsökonom, Public-Health-Forscher und Physiotherapeut am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW. Publikationen, Lebenslauf und laufende Projekte."
+description: "Dr. Alexander Philipp Schurz, MPH, PT: Gesundheitsökonom, Public-Health-Forscher und Physiotherapeut am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW. Projektmanager am WIG der ZHAW. Gesundheitsökonomie, HTA, Qualitätsindikatoren und Projektmanagement."
 pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
 ---
 
@@ -9,15 +9,18 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
   <div>
     <p class="hero-kicker"><span class="nw">Gesundheitsökonom</span> · <span class="nw">Public-Health-Forscher</span> · <span class="nw">Physiotherapeut</span></p>
     <h1 class="hero-name">Dr. Alexander Philipp Schurz<span class="postnominals">, MPH, PT</span></h1>
-    <p class="hero-role">Wissenschaftlicher Projektleiter und Dozent<br>
+    <p class="hero-role">Projektmanager und Dozent<br>
     Winterthurer Institut für Gesundheitsökonomie (WIG)<br>
     Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)</p>
+    <p class="hero-claim">Schwerpunkt: gesundheitsökonomische Evaluation und Qualitätsentwicklung in der ambulanten Versorgung der Schweiz</p>
 ```
 {{< include _links.html >}}
 ```{=html}
   </div>
 </section>
 ```
+
+{{< include _metrics.html >}}
 
 ## Profil
 
@@ -34,6 +37,21 @@ Sie war in die [Back Pain Overweight Obesity Weight Loss Studie (BO2WL)](https:/
 Weitere Arbeitsfelder sind Projektmanagement und Management im Gesundheitswesen.
 
 Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
+
+## Fachgebiete
+
+```{=html}
+<div class="expertise">
+  <article class="exp"><i class="bi bi-kanban"></i><h3>Projekt- und Programmleitung</h3>
+    <p>Projektmanager im NP-QuePT, einem nationalen Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (2025–2034) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK). Zuvor Projektkoordination Digitalisierung bei Medbase Bern Zentrum.</p></article>
+  <article class="exp"><i class="bi bi-graph-up-arrow"></i><h3>Gesundheitsökonomie und HTA</h3>
+    <p>Studienbasierte Kosten-Effektivitäts- und Kosten-Nutzwert-Analysen, Krankheitskostenstudien, ein Discrete-Choice-Experiment zu Präferenzen von Patientinnen und Patienten sowie systematische Übersichten zu ökonomischen Evaluationen. Solche Analysen sind die Grundlage von Health Technology Assessments (HTA) und Vergütungsentscheiden, etwa bei der Prüfung der WZW-Kriterien.</p></article>
+  <article class="exp"><i class="bi bi-clipboard2-pulse"></i><h3>Qualitätsmessung und Berichterstattung</h3>
+    <p>Qualitätsindikatoren, ein Dashboard für Monitoring und Berichterstattung und Qualitätsentwicklungsmassnahmen für die ambulante Physiotherapie (NP-QuePT). Auswertungen von Befragungsdaten, zum Beispiel der Schweizerischen Gesundheitsbefragung 2022.</p></article>
+  <article class="exp"><i class="bi bi-heart-pulse"></i><h3>Klinische Praxis</h3>
+    <p>Physiotherapeut in ambulanten Praxen von 2019 bis 2022 (Medbase Bern Zentrum, PhysioMultengut), vor allem in der Behandlung orthopädischer und sportmedizinischer Patientinnen und Patienten.</p></article>
+</div>
+```
 
 ```{=html}
 <ul class="chips" aria-label="Forschungsschwerpunkte">
@@ -71,7 +89,7 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 <h2>Berufliche Stationen</h2>
 <ul class="timeline">
   <li class="now"><div class="tl-when">Seit 2026</div>
-      <div class="tl-what">Wissenschaftlicher Projektleiter und Dozent</div>
+      <div class="tl-what">Projektmanager und Dozent</div>
       <div class="tl-where">Winterthurer Institut für Gesundheitsökonomie, ZHAW</div>
       <div class="tl-logos"><img src="assets/logos/zhaw.png" alt="ZHAW"></div></li>
   <li><div class="tl-when">2024–2026</div>

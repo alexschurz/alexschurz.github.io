@@ -17,7 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "sczx-personal" / "CV"
-JOBS = {"CV_Schurz_eng.qmd": "CV_Alexander_Schurz.pdf", "CV_Schurz_de.qmd": "CV_Alexander_Schurz_de.pdf"}
+JOBS = {"CV_Schurz_eng.qmd": "CV_Alexander_Schurz.pdf", "CV_Schurz_de.qmd": "CV_Alexander_Schurz_de.pdf",
+        "CV_Schurz_kompakt_eng.qmd": "CV_Alexander_Schurz_short.pdf", "CV_Schurz_kompakt_de.qmd": "CV_Alexander_Schurz_kurz_de.pdf"}
 # Safety net after removal: a hit stops the build (no phone, address or birth date online).
 FORBIDDEN = [
     re.compile(r"\+41[\s\d]{9,}|\b0\d{2}[ ]\d{3}[ ]\d{2}[ ]\d{2}\b"),                 # phone numbers
@@ -43,7 +44,7 @@ def main():
             f = work / qmd
             lines = f.read_text().splitlines()
             kept = [l for l in lines if not any(p.match(l) for p in PRIVATE)]
-            if len(kept) == len(lines):
+            if len(kept) == len(lines) and "kompakt" not in qmd:
                 print(f"Warning: no phone line found in {qmd}; check the header.")
             body = "\n".join(kept)
             hits = [m.group(0) for p in FORBIDDEN for m in p.finditer(body)]

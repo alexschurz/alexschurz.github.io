@@ -2,6 +2,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/**
   render:
     - index.qmd
     - cv.qmd
@@ -29,7 +31,7 @@ website:
       - href: publications.qmd
         text: "Publikationen"
       - href: work-in-progress.qmd
-        text: "Laufende Projekte"
+        text: "Projekte"
       - href: talks.qmd
         text: "Vorträge"
   page-footer:

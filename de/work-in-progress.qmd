@@ -1,8 +1,8 @@
 ---
-title: "Laufende Projekte"
+title: "Projekte"
 ---
 
-Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
+Laufende Projekte und noch nicht publizierte Artikel.
 
 ```{=html}
 <div class="card-grid">
@@ -12,6 +12,7 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
   <div class="project-logos"><img src="assets/logos/physioswiss.svg" alt="Physioswiss"><img src="assets/logos/zhaw.png" alt="ZHAW"></div>
   <h3>Nationales Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT)</h3>
   <dl class="facts">
+    <dt>Ausgangslage</dt><dd>Für die ambulante Physiotherapie ausserhalb der Spitäler gab es bisher kein systematisches nationales Qualitätsentwicklungsprogramm.</dd>
     <dt>Rolle</dt><dd>Projektmanager, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
     <dt>Auftraggeber</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, Schweizer Physiotherapie Verband</dd>
     <dt>Finanzierung</dt><dd>Eidgenössische Qualitätskommission (EQK), Programmdauer 2025–2034</dd>
@@ -20,6 +21,7 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
       <li><a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Dashboard für Monitoring und Berichterstattung</a> erstellen</li>
       <li><a href="https://physioswiss.ch/qualitaet/qualitaet-in-der-physiotherapie/#was-ist-qualitaetsentwicklung" target="_blank" rel="noopener">Qualitätsentwicklungsmassnahmen</a> definieren</li>
     </ul></dd>
+    <dt>Nutzen</dt><dd>Gemäss Pflichtenheft können die neuen Indikatoren nach Programmende in das nationale Qualitätsmonitoring der EQK aufgenommen werden.</dd>
     <dt>Links</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Pflichtenheft der EQK (PDF)</a> · <a href="https://physioswiss.ch/qualitaet/qualitaetsentwicklungsprogramm/" target="_blank" rel="noopener">Programmseite Physioswiss</a> · <a href="https://www.zhaw.ch/de/forschung/projekt/80981" target="_blank" rel="noopener">Projektseite ZHAW</a></dd>
   </dl>
   <p>Die Eidgenössische Qualitätskommission (EQK) strebt ein Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie ausserhalb der Spitäler an, das mit den Praxispartnern entwickelt und später umgesetzt wird.
@@ -34,9 +36,11 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
   <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Kosten-Effektivitäts- und Kosten-Nutzwert-Analyse der BO2WL-Studie</h3>
   <dl class="facts">
-    <dt>Rolle</dt><dd>Verantwortlich für die gesundheitsökonomische Evaluation</dd>
+    <dt>Ausgangslage</dt><dd>Zur Kosteneffektivität von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen Rückenschmerzen gibt es wenig Evidenz.</dd>
+    <dt>Rolle</dt><dd>Verantwortlich für die gesundheitsökonomische Evaluation: Analyseplan, Krankheitskostenanalyse und Kosten-Nutzwert-Analyse</dd>
     <dt>Studie</dt><dd>Internationale multizentrische randomisierte kontrollierte Studie in der Schweiz und in Belgien</dd>
     <dt>Finanzierung</dt><dd>Schweizerischer Nationalfonds (SNF) und Research Foundation – Flanders (FWO)</dd>
+    <dt>Nutzen</dt><dd>Die Ergebnisse können Vergütungsentscheide und Therapieleitlinien in der Schweiz und in Belgien unterstützen.</dd>
   </dl>
   <p>Die <a href="https://www.bfh.ch/de/forschung/referenzprojekte/intervention-bei-uebergewicht/" target="_blank" rel="noopener">Back Pain Overweight Obesity Weight Loss Studie (BO2WL)</a> prüft eine Lebensstilintervention zusätzlich zur üblichen Versorgung im Vergleich zur üblichen Versorgung allein, bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
   Die studienbasierte Evaluation schätzt Kosten und qualitätsadjustierte Lebensjahre (QALY).

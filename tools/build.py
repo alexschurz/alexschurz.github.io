@@ -185,6 +185,21 @@ def links(lang):
     return '<div class="hero-links">' + "".join(b) + "</div>"
 
 
+def metrics(lang):
+    """Key figures under the header; article counts come from PubMed and update themselves."""
+    pubmed = json.loads((ROOT / "data" / "pubmed.json").read_text())
+    n = len(pubmed)
+    f = sum(1 for p in pubmed if p["authors"] and ME.match(p["authors"][0]))
+    items = {
+        "en": [(str(n), "peer-reviewed articles"), (str(f), "as first author"),
+               ("2025–2034", "national quality programme NP-QuePT"), ("4", "Master's theses supervised")],
+        "de": [(str(n), "peer-reviewte Artikel"), (str(f), "als Erstautor"),
+               ("2025–2034", "nationales Qualitätsprogramm NP-QuePT"), ("4", "betreute Masterarbeiten")],
+    }[lang]
+    cells = "".join(f'<div class="metric"><span class="metric-num">{esc(a)}</span><span class="metric-lab">{esc(b)}</span></div>' for a, b in items)
+    return f'<div class="metrics">{cells}</div>'
+
+
 def prepare():
     for lang in LANGS:
         proj = ROOT / lang
@@ -194,6 +209,7 @@ def prepare():
         shutil.copytree(ROOT / "shared", assets)
         (proj / "_links.html").write_text(f"```{{=html}}\n{links(lang)}\n```\n")
         (proj / "_publications.html").write_text(f"```{{=html}}\n{publications(lang)}\n```\n")
+        (proj / "_metrics.html").write_text(f"```{{=html}}\n{metrics(lang)}\n```\n")
         # Work in progress: a card disappears as soon as PubMed lists the article (data/manual.json, wip_until_pubmed)
         titles = " | ".join(p["title"].lower() for p in json.loads((ROOT / "data" / "pubmed.json").read_text()))
         for w in json.loads((ROOT / "data" / "manual.json").read_text()).get("wip_until_pubmed", []):
