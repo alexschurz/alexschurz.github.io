@@ -40,7 +40,7 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 
 ```{=html}
 <div class="expertise">
-  <article class="exp"><i class="bi bi-kanban" aria-hidden="true"></i><h3>Projektmanagement</h3><p>Nationales Qualitätsprogramm NP-QuePT, mit Finanzverantwortung für den wissenschaftlichen Teil. Digitalisierungsprojekt bei Medbase.</p></article>
+  <article class="exp"><i class="bi bi-kanban" aria-hidden="true"></i><h3>Projektmanagement</h3><p>Nationales Qualitätsprogramm NP-QuePT, Budgetverantwortung von rund CHF 3 Mio. Digitalisierungsprojekt bei Medbase.</p></article>
   <article class="exp"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><h3>Gesundheitsökonomie und HTA</h3><p>Kosten-Nutzwert-Analysen, Krankheitskosten, Discrete-Choice-Experimente.</p></article>
   <article class="exp"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><h3>Qualitätsmessung</h3><p>Qualitätsindikatoren, Dashboards, Qualitätsentwicklungsmassnahmen.</p></article>
   <article class="exp"><i class="bi bi-heart-pulse" aria-hidden="true"></i><h3>Klinische Praxis</h3><p>Physiotherapeut in Orthopädie und Sportmedizin, 2019–2022.</p></article>

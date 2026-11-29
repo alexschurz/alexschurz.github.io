@@ -14,7 +14,7 @@ Laufende Projekte und noch nicht publizierte Artikel.
   <dl class="facts">
     <dt>Ausgangslage</dt><dd>Für die ambulante Physiotherapie ausserhalb der Spitäler gab es bisher kein systematisches nationales Qualitätsentwicklungsprogramm.</dd>
     <dt>Rolle</dt><dd>Projektmanager, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
-    <dt>Finanzen</dt><dd>Finanzverantwortung für den wissenschaftlichen Teil des Programms und für das Budget des WIG</dd>
+    <dt>Budget</dt><dd>Budgetverantwortung von rund CHF 3 Mio.</dd>
     <dt>Auftraggeber</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, Schweizer Physiotherapie Verband</dd>
     <dt>Finanzierung</dt><dd>Eidgenössische Qualitätskommission (EQK), Programmdauer 2025–2034</dd>
     <dt>Ziele</dt><dd><ul class="goals">
