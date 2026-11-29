@@ -8,6 +8,7 @@ Ausgewählte wissenschaftliche Vorträge. Eigener Name fett.
 <div class="pub-list talks">
 
 <article class="pub talk">
+  <div class="project-logos talk-logo"><img src="assets/logos/sggoe.svg" alt="SGGÖ – Swiss Society of Health Economics"></div>
   <div class="talk-head"><span class="badge-status">2025</span><span class="badge-period"><i class="bi bi-geo-alt"></i> St. Gallen, Schweiz</span></div>
   <div class="pub-title">Cost of illness analysis in individuals with overweight or obesity and chronic low back pain in the Bern metropolitan area (the BO2WL trial)</div>
   <div class="pub-authors"><strong class="me">Schurz AP</strong>, Lutz N, Liechti M, Malfliet A, Vanroose M, Nijs J, Van Bogaert W, Clarys P, Clijsen R, Baur H, Taeymans J, Deliens T</div>
@@ -15,6 +16,7 @@ Ausgewählte wissenschaftliche Vorträge. Eigener Name fett.
 </article>
 
 <article class="pub talk">
+  <div class="project-logos talk-logo"><img src="assets/logos/euhea.svg" alt="EuHEA"></div>
   <div class="talk-head"><span class="badge-status">2024</span><span class="badge-period"><i class="bi bi-geo-alt"></i> Wien, Österreich</span></div>
   <div class="pub-title">Health economic evaluation of weight reduction interventions in individuals suffering from overweight or obesity and a musculoskeletal diagnosis: a systematic review</div>
   <div class="pub-authors"><strong class="me">Schurz AP</strong>, Walter MM, Liechti M, Clijsen R, Deliens T, Taeymans J, Lutz N</div>
@@ -22,6 +24,7 @@ Ausgewählte wissenschaftliche Vorträge. Eigener Name fett.
 </article>
 
 <article class="pub talk">
+  <div class="project-logos talk-logo"><img src="assets/logos/wp.svg" alt="World Physiotherapy"></div>
   <div class="talk-head"><span class="badge-status">2023</span><span class="badge-period"><i class="bi bi-geo-alt"></i> Dubai, Vereinigte Arabische Emirate</span></div>
   <div class="pub-title">Impairment-based assessments for patients with lateral ankle sprain: a systematic review of measurement properties</div>
   <div class="pub-authors"><strong class="me">Schurz AP</strong>, Wagemans J, Bleakley C, Kuppens K, Vissers D, Taeymans J</div>

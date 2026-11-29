@@ -260,6 +260,8 @@ body.quarto-dark .app img[src*="github"] { filter: invert(1); }
 // ---------- Talks ----------
 .talks { margin-top: 1.2rem; }
 .talk { border-left-color: var(--accent-2); }
+.talk-logo img { height: 38px; max-width: 150px; }
+.talk-logo img[src*="sggoe"] { height: 52px; }
 .talk-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .45rem; }
 
 // ---------- Logo ----------
