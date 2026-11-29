@@ -20,12 +20,13 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
 ## Profil
 
 [Gesundheitsökonom und Physiotherapeut am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW.
-Wissenschaftliche Projektleitung des Nationalen Qualitätsentwicklungsprogramms in der ambulanten Physiotherapie (NP-QuePT) im Auftrag von physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK).]{.lead-text}
+Wissenschaftliche Projektleitung des Nationalen Qualitätsentwicklungsprogramms in der ambulanten Physiotherapie (NP-QuePT) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK).]{.lead-text}
 
 Der Forschungsschwerpunkt liegt auf der gesundheitsökonomischen Evaluation von Interventionen bei muskuloskelettalen Erkrankungen.
-Dazu gehören studienbasierte Kosten-Nutzwert-Analysen aus Sicht des Gesundheitswesens und aus gesellschaftlicher Perspektive, Krankheitskostenstudien, systematische Übersichtsarbeiten und ein Discrete-Choice-Experiment.
-Die Dissertation an der Vrije Universiteit Brussel (2026) untersuchte die Kosteneffektivität von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
-Sie war in die BO2WL-Studie eingebettet, eine internationale randomisierte kontrollierte Studie in der Schweiz und in Belgien.
+Dazu gehören studienbasierte Kosten-Nutzwert-Analysen, Krankheitskostenstudien, systematische Übersichtsarbeiten und ein Discrete-Choice-Experiment.
+Die Dissertation an der Vrije Universiteit Brussel (2022–2026) untersuchte gesundheitsökonomische Aspekte von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
+Sie war in die [Back Pain Overweight Obesity Weight Loss Studie (BO2WL)](https://www.bfh.ch/de/forschung/referenzprojekte/intervention-bei-uebergewicht/) eingebettet, eine internationale randomisierte kontrollierte Studie in der Schweiz und in Belgien.
+Weitere Arbeitsfelder sind Projektmanagement und Management im Gesundheitswesen.
 Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
 
 ```{=html}
@@ -37,22 +38,24 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li>Rückenschmerzen</li>
   <li>Lebensstilinterventionen</li>
   <li>Discrete-Choice-Experimente</li>
+  <li>Projektmanagement</li>
+  <li>Management im Gesundheitswesen</li>
 </ul>
 
 <div class="two-col">
 <div>
 <h2>Ausbildung</h2>
 <ul class="timeline">
-  <li><div class="tl-when">2026</div>
+  <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">PhD in Rehabilitation Sciences and Physiotherapy</div>
       <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgien</div></li>
-  <li><div class="tl-when">2026</div>
+  <li><div class="tl-when">2023–2026</div>
       <div class="tl-what">Master of Public Health (MPH)</div>
       <div class="tl-where">Universität Bern</div></li>
-  <li><div class="tl-when">2022</div>
+  <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc Physiotherapie</div>
       <div class="tl-where">Berner Fachhochschule (BFH)</div></li>
-  <li><div class="tl-when">2019</div>
+  <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc Physiotherapie und Staatsexamen Physiotherapie</div>
       <div class="tl-where">Technische Hochschule Rosenheim, Deutschland</div></li>
 </ul>

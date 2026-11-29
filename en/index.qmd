@@ -20,12 +20,13 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 ## About
 
 [Health economist and physiotherapist at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW).
-Scientific project lead of the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
+Scientific project lead of the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
 
 Research focuses on the health economic evaluation of interventions for musculoskeletal disorders.
-This includes trial-based cost-utility analyses from a healthcare and a societal perspective, cost of illness studies, systematic reviews and a discrete choice experiment.
-The doctoral thesis at the Vrije Universiteit Brussel (2026) examined the cost-effectiveness of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
-It was embedded in the BO2WL trial, an international randomised controlled trial in Switzerland and Belgium.
+This includes trial-based cost-utility analyses, cost of illness studies, systematic reviews and a discrete choice experiment.
+The PhD thesis at the Vrije Universiteit Brussel (2022–2026) examined the health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
+It was embedded in the [Back Pain Overweight Obesity Weight Loss (BO2WL) trial](https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/), an international randomised controlled trial in Switzerland and Belgium.
+Further areas of work are project management and healthcare management.
 Teaching covers applied statistics and health economic evaluation.
 
 ```{=html}
@@ -37,22 +38,24 @@ Teaching covers applied statistics and health economic evaluation.
   <li>Low back pain</li>
   <li>Lifestyle interventions</li>
   <li>Discrete choice experiments</li>
+  <li>Project management</li>
+  <li>Healthcare management</li>
 </ul>
 
 <div class="two-col">
 <div>
 <h2>Education</h2>
 <ul class="timeline">
-  <li><div class="tl-when">2026</div>
+  <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">PhD in Rehabilitation Sciences and Physiotherapy</div>
       <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgium</div></li>
-  <li><div class="tl-when">2026</div>
+  <li><div class="tl-when">2023–2026</div>
       <div class="tl-what">Master of Public Health (MPH)</div>
       <div class="tl-where">University of Bern, Switzerland</div></li>
-  <li><div class="tl-when">2022</div>
+  <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc in Physiotherapy</div>
       <div class="tl-where">Bern University of Applied Sciences (BFH), Switzerland</div></li>
-  <li><div class="tl-when">2019</div>
+  <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc in Physiotherapy and State Examination in Physiotherapy</div>
       <div class="tl-where">Rosenheim Technical University of Applied Sciences, Germany</div></li>
 </ul>

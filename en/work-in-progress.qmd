@@ -12,8 +12,9 @@ Current projects and analyses that have not yet been published.
   <h3>National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT)</h3>
   <dl class="facts">
     <dt>Role</dt><dd>Project manager and scientific project lead, ZHAW Winterthur Institute of Health Economics</dd>
-    <dt>Commissioned by</dt><dd>physioswiss, the Swiss association of physiotherapists</dd>
-    <dt>Funding</dt><dd>Federal Quality Commission (FQC)</dd>
+    <dt>Commissioned by</dt><dd>Physioswiss, the Swiss association of physiotherapists</dd>
+    <dt>Funding</dt><dd>Federal Quality Commission (FQC), programme period 2025–2034</dd>
+    <dt>Programme</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Specification of the FQC (PDF, in German)</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">FQC programme overview</a></dd>
   </dl>
   <p>The programme aims to establish systematic quality development in outpatient physiotherapy in Switzerland.
   The first phase, until mid-2027, builds the information base for later phases.
@@ -29,8 +30,8 @@ Current projects and analyses that have not yet been published.
     <dt>Trial</dt><dd>International multicentre randomised controlled trial in Switzerland and Belgium</dd>
     <dt>Funding</dt><dd>Swiss National Science Foundation (SNSF) and Research Foundation – Flanders (FWO)</dd>
   </dl>
-  <p>The BO2WL trial evaluates a healthy lifestyle intervention in addition to usual care, compared to usual care alone, in individuals with overweight or obesity and chronic non-specific low back pain.
-  The trial-based economic evaluation estimates costs and quality-adjusted life years (QALYs) from a healthcare and a societal perspective (i.e., including productivity losses).
+  <p>The <a href="https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/" target="_blank" rel="noopener">Back Pain Overweight Obesity Weight Loss (BO2WL) trial</a> evaluates a healthy lifestyle intervention in addition to usual care, compared to usual care alone, in individuals with overweight or obesity and chronic non-specific low back pain.
+  The trial-based economic evaluation estimates costs and quality-adjusted life years (QALYs).
   The analysis follows the published health economic analysis plan (<a href="https://doi.org/10.1136/bmjopen-2024-098272" target="_blank" rel="noopener">BMJ Open 2025</a>) and builds on the cost of illness analysis of the Swiss trial participants (<a href="https://doi.org/10.3389/fpubh.2025.1705891" target="_blank" rel="noopener">Frontiers in Public Health 2026</a>).
   The cost-effectiveness and cost-utility results are being prepared for publication.</p>
 </article>
