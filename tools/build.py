@@ -10,6 +10,7 @@ from data/*.json, render both Quarto projects and merge them into _site/.
 """
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -153,6 +154,13 @@ def publications(lang):
 def links(lang):
     t = T[lang]
     p = json.loads((ROOT / "data" / "profile.json").read_text())
+    # e-mail addresses never in the public repo: GitHub secrets (build) or local file (preview)
+    local = ROOT / "data" / "profile.local.json"
+    if local.exists():
+        p.update({k: v for k, v in json.loads(local.read_text()).items() if v})
+    for key, env in (("email_work", "EMAIL_WORK"), ("email_private", "EMAIL_PRIVATE")):
+        if os.environ.get(env):
+            p[key] = os.environ[env].strip()
     b = []
 
     def mail(addr, label, icon):

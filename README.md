@@ -11,7 +11,7 @@ Published with GitHub Pages at <https://alexschurz.github.io>.
 | `shared/` | Design (`light.scss`, `dark.scss`, `rules.scss`), logo «APS» (`logo.svg`, also favicon), language switch (`site.html`), photo (600 px, from the ZHAW portrait), CV PDFs. Copied to `en/assets` and `de/assets` at build |
 | `data/pubmed.json` | Publication list from PubMed (generated, do not edit) |
 | `data/manual.json` | Publications PubMed does not list: accepted articles, thesis, reports |
-| `data/profile.json` | Contact buttons (ZHAW and personal e-mail, ORCID, LinkedIn, GitHub, ZHAW, Google Scholar). Empty value hides the button |
+| `data/profile.json` | Contact buttons (without e-mail addresses: these come from the repository secret `EMAIL_WORK` (only the ZHAW address is shown); for a local preview from `data/profile.local.json`, not in git). Buttons: (ZHAW and personal e-mail, ORCID, LinkedIn, GitHub, ZHAW, Google Scholar). Empty value hides the button |
 | `tools/` | `pubmed_update.py`, `build.py`, `cv_web.py` |
 
 ## Common tasks
