@@ -10,7 +10,8 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
     <p class="hero-kicker"><span class="nw">Gesundheitsökonom</span> · <span class="nw">Public-Health-Forscher</span> · <span class="nw">Physiotherapeut</span></p>
     <h1 class="hero-name">Dr. Alexander Philipp Schurz<span class="postnominals">, MPH, PT</span></h1>
     <p class="hero-role">Projektmanager und Dozent<br>
-    Winterthurer Institut für Gesundheitsökonomie (WIG), Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)</p>
+    Winterthurer Institut für Gesundheitsökonomie (WIG)<br>
+    Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)</p>
 ```
 {{< include _links.html >}}
 ```{=html}
