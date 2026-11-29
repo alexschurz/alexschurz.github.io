@@ -37,9 +37,6 @@ Teaching covers applied statistics and health economic evaluation.
   <li>Health economic evaluation</li>
   <li>Discrete choice experiments</li>
   <li>Lifestyle interventions</li>
-  <li>Cost-utility analysis</li>
-  <li>Cost of illness</li>
-  <li>Low back pain</li>
 </ul>
 
 <div class="two-col">

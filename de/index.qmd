@@ -37,9 +37,6 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li>Gesundheitsökonomische Evaluation</li>
   <li>Discrete-Choice-Experimente</li>
   <li>Lebensstilinterventionen</li>
-  <li>Kosten-Nutzwert-Analyse</li>
-  <li>Krankheitskosten</li>
-  <li>Rückenschmerzen</li>
 </ul>
 
 <div class="two-col">
