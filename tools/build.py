@@ -203,7 +203,29 @@ def render():
     shutil.copytree(ROOT / "en" / "_site", site)
     shutil.copytree(ROOT / "de" / "_site", site / "de")
     (site / ".nojekyll").write_text("")
+    seo(site)
     print(f"Website built: {site}")
+
+
+BASE = "https://alexschurz.github.io/"
+
+
+def seo(site):
+    """Search engines: one robots.txt for both languages, hreflang links between EN and DE pages."""
+    (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\nSitemap: {BASE}de/sitemap.xml\n")
+    for page in (site).glob("*.html"):
+        de = site / "de" / page.name
+        if not de.exists():
+            continue
+        name = "" if page.name == "index.html" else page.name
+        links = (f'<link rel="alternate" hreflang="en" href="{BASE}{name}">'
+                 f'<link rel="alternate" hreflang="de" href="{BASE}de/{name}">'
+                 f'<link rel="alternate" hreflang="x-default" href="{BASE}{name}">')
+        for f, canon in ((page, f"{BASE}{name}"), (de, f"{BASE}de/{name}")):
+            h = f.read_text()
+            if '<link rel="alternate" hreflang=' not in h:
+                h = h.replace("</head>", f'{links}<link rel="canonical" href="{canon}"></head>', 1)
+                f.write_text(h)
 
 
 if __name__ == "__main__":

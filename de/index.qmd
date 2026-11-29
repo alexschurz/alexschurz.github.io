@@ -1,4 +1,5 @@
 ---
+description: "Dr. Alexander Philipp Schurz, MPH, PT: Gesundheitsökonom, Public-Health-Forscher und Physiotherapeut am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW. Publikationen, Lebenslauf und laufende Projekte."
 pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
 ---
 

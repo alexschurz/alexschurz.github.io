@@ -1,4 +1,5 @@
 ---
+description: "Alexander Schurz, PhD, MPH, PT: health economist, public health researcher and physiotherapist at the Winterthur Institute of Health Economics (WIG), ZHAW. Publications, CV and current projects."
 pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 ---
 
