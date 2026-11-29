@@ -173,7 +173,7 @@ a { text-underline-offset: .18em; }
 // ---------- Claim, metrics, expertise ----------
 .hero-claim { font-family: $headings-font-family; font-style: italic; font-size: 1.08rem; color: var(--ink); margin: -.3rem 0 1rem; }
 .metrics {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+  display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0;
   margin: .5rem 0 2rem; background: var(--card); border: 1px solid var(--line); border-radius: .9rem; box-shadow: var(--shadow);
 }
 .metric { padding: 1rem .9rem; text-align: center; border-left: 1px solid var(--line); }
@@ -321,9 +321,9 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
   .hero-name { font-size: 2rem; }
   .two-col { grid-template-columns: 1fr; }
   .expertise { grid-template-columns: 1fr 1fr; }
-  .metrics { grid-template-columns: 1fr 1fr; }
-  .metric:nth-child(3) { border-left: 0; }
-  .metric:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .metric { padding: .8rem .4rem; }
+  .metric-num { font-size: 1.4rem; }
+  .metric-lab { font-size: .74rem; }
   .pub-year-group { grid-template-columns: 1fr; gap: .2rem; }
   .pub-year { position: static; margin: 0; }
   .cv-frame { height: 70vh; }
