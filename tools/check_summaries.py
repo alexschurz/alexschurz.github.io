@@ -34,7 +34,7 @@ def main():
             pmid = art.findtext("MedlineCitation/PMID")
             abstracts[pmid] = "\n".join("".join(x.itertext()) for x in art.findall(".//Abstract/AbstractText"))
         lines = ["New PubMed article(s) without a short summary («In brief» / «In Kürze»).",
-                 "Please add an entry per PMID to `data/summaries.json` (EN and DE, style sczx, 95% CI where reported).", ""]
+                 "Please add an entry per PMID to `data/summaries.json`: aim, primary outcome and main result, each in EN and DE (style sczx, 95% CI where reported).", ""]
         for p in missing:
             lines += [f"### PMID {p['pmid']}: {p['title']}",
                       f"https://pubmed.ncbi.nlm.nih.gov/{p['pmid']}/", "",

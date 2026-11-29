@@ -82,10 +82,13 @@ def tags_html(tags, lang):
 
 
 def brief(entry, lang):
+    """Box under a publication: aim, primary outcome, main result (data/summaries.json)."""
     if not entry or not entry.get(lang):
         return ""
-    label = "In brief" if lang == "en" else "In Kürze"
-    return f'<div class="pub-brief"><span class="pub-brief-lab">{label}</span> {esc(entry[lang])}</div>'
+    lab = {"en": ("Aim", "Primary outcome", "In brief"), "de": ("Ziel", "Hauptzielgrösse", "In Kürze")}[lang]
+    rows = [(lab[0], entry.get(f"aim_{lang}")), (lab[1], entry.get(f"outcome_{lang}")), (lab[2], entry[lang])]
+    inner = "".join(f'<div class="pub-brief-row"><span class="pub-brief-lab">{esc(a)}</span> {esc(t)}</div>' for a, t in rows if t)
+    return f'<div class="pub-brief">{inner}</div>'
 
 
 def publications(lang):

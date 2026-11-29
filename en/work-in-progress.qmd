@@ -14,6 +14,7 @@ Current projects and articles that are not yet published.
   <dl class="facts">
     <dt>Context</dt><dd>Outpatient physiotherapy outside hospitals has had no systematic national quality development programme.</dd>
     <dt>Role</dt><dd>Project manager, ZHAW Winterthur Institute of Health Economics</dd>
+    <dt>Budget</dt><dd>Financial responsibility for the scientific part of the programme and for the budget of the WIG</dd>
     <dt>Commissioned by</dt><dd><a href="https://physioswiss.ch/" target="_blank" rel="noopener">Physioswiss</a>, the Swiss association of physiotherapists</dd>
     <dt>Funding</dt><dd>Federal Quality Commission (FQC), programme period 2025–2034</dd>
     <dt>Goals</dt><dd><ul class="goals">

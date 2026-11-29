@@ -1,51 +1,99 @@
 {
-  "_note": "Short summary («In brief» / «In Kürze») per PubMed article, keyed by PMID. null = intentionally no summary. Style: sczx, results with 95% CI where reported, no target groups. New PubMed articles without an entry are reported as a GitHub issue by the weekly workflow.",
+  "_note": "Aim, primary outcome and short summary («In brief» / «In Kürze») per PubMed article, keyed by PMID. null = intentionally no summary. Style: sczx, results with 95% CI where reported, no target groups. New PubMed articles without an entry are reported as a GitHub issue by the weekly workflow.",
   "42374390": {
+    "aim_en": "To investigate the association between leisure-time physical activity and low back pain in adults in Switzerland.",
+    "outcome_en": "Self-reported low back pain in the previous four weeks (none, a little, strong).",
+    "aim_de": "Den Zusammenhang zwischen körperlicher Aktivität in der Freizeit und Rückenschmerzen bei Erwachsenen in der Schweiz untersuchen.",
+    "outcome_de": "Selbst berichtete Rückenschmerzen in den letzten vier Wochen (keine, leichte, starke).",
     "en": "In the Swiss Health Survey 2022 (n = 13,418), physically trained individuals had lower odds of strong low back pain than physically inactive individuals (adjusted OR = 0.35, 95% CI = [0.26; 0.49]). Promoting leisure-time physical activity may help to reduce the burden of low back pain, although the cross-sectional design does not allow causal conclusions.",
     "de": "In der Schweizerischen Gesundheitsbefragung 2022 (n = 13'418) hatten körperlich trainierte Personen seltener starke Rückenschmerzen als körperlich inaktive (adjustiertes OR = 0,35, 95 %-KI [0,26; 0,49]). Bewegungsförderung dürfte zur Senkung der Krankheitslast beitragen, der Querschnitt lässt aber keine kausalen Schlüsse zu."
   },
   "41607914": {
+    "aim_en": "To assess the cost of illness of individuals with chronic low back pain and overweight or obesity in the Bern metropolitan area from a societal perspective.",
+    "outcome_en": "Societal costs over three months (direct and indirect costs, 2025 Swiss Francs).",
+    "aim_de": "Die Krankheitskosten von Personen mit chronischen Rückenschmerzen und Übergewicht oder Adipositas in der Region Bern aus gesellschaftlicher Perspektive bestimmen.",
+    "outcome_de": "Gesellschaftliche Kosten über drei Monate (direkte und indirekte Kosten, in Franken des Jahres 2025).",
     "en": "Over three months, individuals with overweight or obesity and chronic low back pain incurred mean societal costs of CHF 2,850 (95% CI = [1,667; 3,829]). Indirect costs (i.e., absenteeism, presenteeism and impaired unpaid work) accounted for 80% of these costs.",
     "de": "In drei Monaten fielen bei Personen mit Übergewicht oder Adipositas und chronischen Rückenschmerzen gesellschaftliche Kosten von durchschnittlich CHF 2'850 an (95 %-KI [1'667; 3'829]). 80 % davon waren indirekte Kosten durch Absenzen, Präsentismus und eingeschränkte unbezahlte Arbeit."
   },
   "39285383": {
+    "aim_en": "To investigate whether adding a weight loss intervention to musculoskeletal therapy is cost-effective compared to musculoskeletal therapy alone.",
+    "outcome_en": "Incremental cost-utility ratio (ICUR), i.e., costs per quality-adjusted life year (QALY) gained.",
+    "aim_de": "Untersuchen, ob eine Gewichtsreduktion zusätzlich zur muskuloskelettalen Therapie im Vergleich zur Therapie allein kosteneffektiv ist.",
+    "outcome_de": "Inkrementelles Kosten-Nutzwert-Verhältnis (ICUR), also Kosten pro gewonnenem qualitätsadjustiertem Lebensjahr (QALY).",
     "en": "Eight economic evaluations (n = 1,726) provided weak but consistent evidence that adding a weight loss intervention to musculoskeletal therapy may be cost-effective. From a healthcare perspective, ICURs ranged from € 13,580 to € 34,412 per QALY gained. From a societal perspective, the ICUR was € 30,275 per QALY gained.",
     "de": "Acht ökonomische Evaluationen (n = 1'726) zeigen schwache, aber konsistente Evidenz, dass eine Gewichtsreduktion zusätzlich zur muskuloskelettalen Therapie kosteneffektiv sein kann. Aus Sicht des Gesundheitswesens lagen die ICUR bei € 13'580 bis € 34'412 pro gewonnenem QALY, aus gesellschaftlicher Perspektive bei € 30'275."
   },
   "40541436": {
+    "aim_en": "To describe the planned health economic evaluation of the BO2WL trial in Switzerland and Belgium.",
+    "outcome_en": "Incremental cost-utility and cost-effectiveness ratios from a societal perspective (costs, QALYs, pain intensity).",
+    "aim_de": "Die geplante gesundheitsökonomische Evaluation der BO2WL-Studie in der Schweiz und in Belgien beschreiben.",
+    "outcome_de": "Inkrementelle Kosten-Nutzwert- und Kosten-Effektivitäts-Verhältnisse aus gesellschaftlicher Perspektive (Kosten, QALY, Schmerzintensität).",
     "en": "The analysis plan specifies, before the end of the trial, how costs and outcomes of the lifestyle intervention will be evaluated in Switzerland and Belgium from a societal perspective. This keeps the later analysis transparent.",
     "de": "Der Analyseplan legt vor Studienende fest, wie Kosten und Nutzen der Lebensstilintervention in der Schweiz und in Belgien aus gesellschaftlicher Perspektive bewertet werden. So bleibt die spätere Analyse nachvollziehbar."
   },
   "40801269": {
+    "aim_en": "To evaluate whether a lifestyle intervention combining diet, physical activity and physiotherapy reduces pain in individuals with chronic non-specific low back pain and overweight or obesity.",
+    "outcome_en": "Pain intensity (Brief Pain Inventory).",
+    "aim_de": "Prüfen, ob eine Lebensstilintervention aus Ernährung, körperlicher Aktivität und Physiotherapie die Schmerzen bei Personen mit chronischen unspezifischen Rückenschmerzen und Übergewicht oder Adipositas senkt.",
+    "outcome_de": "Schmerzintensität (Brief Pain Inventory).",
     "en": "Protocol of the BO2WL trial with 252 participants in Switzerland and Belgium. The trial evaluates whether a weight reduction programme in addition to pain neuroscience education and exercise therapy reduces pain more than this treatment alone.",
     "de": "Protokoll der BO2WL-Studie mit 252 Teilnehmenden in der Schweiz und in Belgien. Die Studie prüft, ob ein Programm zur Gewichtsreduktion zusätzlich zu Schmerzedukation und Bewegungstherapie die Schmerzen stärker senkt als diese Behandlung allein."
   },
   "41341695": {
+    "aim_en": "To evaluate attitudes, barriers and practices of physiotherapists regarding weight management for individuals with chronic pain and overweight or obesity.",
+    "outcome_en": "Recommending and offering weight reduction interventions.",
+    "aim_de": "Einstellungen, Hindernisse und Vorgehen von Physiotherapeutinnen und Physiotherapeuten beim Gewichtsmanagement für Personen mit chronischen Schmerzen und Übergewicht oder Adipositas erfassen.",
+    "outcome_de": "Empfehlen und Anbieten von Interventionen zur Gewichtsreduktion.",
     "en": "Of 581 responding physiotherapists, 82% recommended weight reduction, but only 57% had received corresponding training in their entry-level education. Interventions focused mainly on physical activity. Nutrition, sleep and stress were rarely addressed.",
     "de": "Von 581 antwortenden Physiotherapeutinnen und Physiotherapeuten empfahlen 82 % eine Gewichtsreduktion, aber nur 57 % waren dafür in der Grundausbildung geschult worden. Die Angebote betrafen vor allem Bewegung. Ernährung, Schlaf oder Stress kamen selten vor."
   },
   "39622629": {
+    "aim_en": "To evaluate the association between pain intensity and body composition in adults with chronic non-specific low back pain.",
+    "outcome_en": "Correlation of pain intensity with body mass index, waist-hip ratio and waist circumference.",
+    "aim_de": "Den Zusammenhang zwischen Schmerzintensität und Körperzusammensetzung bei Erwachsenen mit chronischen unspezifischen Rückenschmerzen untersuchen.",
+    "outcome_de": "Korrelation der Schmerzintensität mit Body-Mass-Index, Taille-Hüft-Verhältnis und Taillenumfang.",
     "en": "Across 22 studies, the association between body mass index and pain intensity was very weak (r = 0.11, 95% CI = [0.04; 0.18]), with very low quality of evidence. Randomised controlled trials are needed before clinical recommendations can be made.",
     "de": "Über 22 Studien zeigte sich nur ein sehr schwacher Zusammenhang zwischen Body-Mass-Index und Schmerzintensität (r = 0,11, 95 %-KI [0,04; 0,18]), bei sehr niedriger Evidenzqualität. Für Behandlungsempfehlungen braucht es randomisierte Studien."
   },
   "42272201": {
+    "aim_en": "To identify tools for assessing the clinical learning environment in health professions education and to report their measurement properties.",
+    "outcome_en": "Measurement properties according to COSMIN (content and structural validity).",
+    "aim_de": "Instrumente zur Beurteilung der klinischen Lernumgebung in Gesundheitsberufen finden und ihre Messeigenschaften beschreiben.",
+    "outcome_de": "Messeigenschaften nach COSMIN (Inhalts- und Strukturvalidität).",
     "en": "Of 28 tools for assessing the clinical learning environment, only four showed sufficient content validity. Few instruments are therefore suitable for monitoring the quality of clinical placements.",
     "de": "Von 28 Instrumenten zur Beurteilung der klinischen Lernumgebung zeigten nur vier eine ausreichende Inhaltsvalidität. Für die Qualitätsprüfung von Praktika eignen sich also nur wenige Instrumente."
   },
   "40184416": null,
   "37801794": {
+    "aim_en": "To determine the statistical stability of randomised controlled trials on the prevention of ankle sprains.",
+    "outcome_en": "Fragility Index and Fragility Quotient.",
+    "aim_de": "Die statistische Stabilität randomisierter kontrollierter Studien zur Vorbeugung von Sprunggelenksverletzungen bestimmen.",
+    "outcome_de": "Fragility Index und Fragility Quotient.",
     "en": "In 45 trials on ankle sprain prevention, a median of four changed outcome events would have reversed statistical significance, and in 80% of the trials more participants were lost to follow-up. The evidence for prevention programmes is therefore less stable than p-values suggest.",
     "de": "In 45 Studien zur Vorbeugung von Sprunggelenksverletzungen hätten im Median vier andere Ereignisse genügt, um die statistische Signifikanz zu kippen. In 80 % der Studien brachen mehr Personen die Teilnahme ab. Die Evidenz für Präventionsprogramme ist damit weniger stabil, als die p-Werte nahelegen."
   },
   "36812288": {
+    "aim_en": "To investigate the measurement properties of assessments for individuals with a history of lateral ankle sprain.",
+    "outcome_en": "Measurement properties according to COSMIN.",
+    "aim_de": "Die Messeigenschaften von Tests und Fragebögen für Personen nach Sprunggelenksverletzung untersuchen.",
+    "outcome_de": "Messeigenschaften nach COSMIN.",
     "en": "The Cumberland Ankle Instability Tool (CAIT), the Multiple Hop test and the Star Excursion Balance Test showed good measurement properties in individuals after lateral ankle sprain. This helps practices to select instruments for monitoring outcomes.",
     "de": "Der Fragebogen CAIT, der Multiple-Hop-Test und der Star Excursion Balance Test zeigten gute Messeigenschaften bei Personen nach Sprunggelenksverletzung. Das hilft Praxen bei der Wahl von Instrumenten für die Verlaufsmessung."
   },
   "36716507": {
+    "aim_en": "To determine which impairments exercises in rehabilitation programmes address after acute ankle sprain and whether they reflect injury mechanisms.",
+    "outcome_en": "Characteristics of the exercises (impairment addressed, plane of movement, weight bearing, flight phase).",
+    "aim_de": "Bestimmen, welche Beeinträchtigungen die Übungen in Rehabilitationsprogrammen nach akuter Sprunggelenksverletzung behandeln und ob sie die Verletzungsmechanismen abbilden.",
+    "outcome_de": "Merkmale der Übungen (behandelte Beeinträchtigung, Bewegungsebene, Belastung, Flugphase).",
     "en": "Exercises in 14 trials were mostly simple movements in the sagittal plane, and only 18% included jumping or landing. Rehabilitation programmes should reflect the mechanisms of re-injury more closely.",
     "de": "Die Übungen in 14 Studien waren meist einfach und auf die Sagittalebene beschränkt, nur 18 % enthielten Sprünge oder Landungen. Rehabilitationsprogramme sollten näher an den Mechanismen erneuter Verletzungen ansetzen."
   },
   "35134061": {
+    "aim_en": "To evaluate whether exercise-based rehabilitation reduces re-injury after acute lateral ankle sprain.",
+    "outcome_en": "Re-injury prevalence and incidence at 12 months.",
+    "aim_de": "Prüfen, ob übungsbasierte Rehabilitation erneute Verletzungen nach akuter Sprunggelenksverletzung reduziert.",
+    "outcome_de": "Prävalenz und Inzidenz erneuter Verletzungen nach 12 Monaten.",
     "en": "Exercise-based rehabilitation reduced the odds of a recurrent ankle sprain at 12 months compared to usual care (OR = 0.60, 95% CI = [0.36; 0.99]). It may therefore reduce re-injuries and related costs.",
     "de": "Übungsbasierte Rehabilitation senkte die Chance einer erneuten Sprunggelenksverletzung nach 12 Monaten im Vergleich zur üblichen Versorgung (OR = 0,60, 95 %-KI [0,36; 0,99]). Sie dürfte damit Folgeverletzungen und deren Kosten verringern."
   }

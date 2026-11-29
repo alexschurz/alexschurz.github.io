@@ -271,6 +271,7 @@ body.quarto-dark .app img[src*="github"] { filter: invert(1); }
 }
 .pub-brief { font-size: .9rem; margin-top: .45rem; padding: .45rem .7rem; background: var(--accent-soft); border-radius: .5rem; line-height: 1.5; }
 .pub-brief-lab { font-weight: 700; color: var(--accent); margin-right: .25rem; }
+.pub-brief-row + .pub-brief-row { margin-top: .3rem; }
 .pub-meta { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .55rem; }
 .pub-tag {
   font-size: .72rem; padding: .12rem .55rem; border-radius: 999px;
