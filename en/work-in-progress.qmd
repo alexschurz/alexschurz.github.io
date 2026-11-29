@@ -14,12 +14,13 @@ Current projects and analyses that have not yet been published.
     <dt>Role</dt><dd>Project manager and scientific project lead, ZHAW Winterthur Institute of Health Economics</dd>
     <dt>Commissioned by</dt><dd>Physioswiss, the Swiss association of physiotherapists</dd>
     <dt>Funding</dt><dd>Federal Quality Commission (FQC), programme period 2025–2034</dd>
-    <dt>Programme</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Specification of the FQC (PDF, in German)</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">FQC programme overview</a></dd>
+    <dt>Links</dt><dd><a href="https://www.zhaw.ch/en/research/project/80981" target="_blank" rel="noopener">ZHAW project page</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">FQC programme page</a> · <a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Programme specification (PDF, in German)</a></dd>
   </dl>
-  <p>The programme aims to establish systematic quality development in outpatient physiotherapy in Switzerland.
-  The first phase, until mid-2027, builds the information base for later phases.
-  It covers relevant clinical conditions, quality indicators, quality management approaches, examples of best practice and the current situation in physiotherapy practices, including a national survey.
-  The ZHAW team carries out most of these work packages.</p>
+  <p>The Federal Quality Commission (FQC) aims to implement a quality development programme in outpatient physiotherapy outside hospitals, developed and later implemented together with practice partners.
+  According to the FQC specification, the programme defines areas with an important need for action, including the five to six most relevant clinical conditions.
+  It develops measurable goals and evidence-based measures and estimates the feasibility of implementation.
+  If feasibility is confirmed, an implementation package is piloted, scaled up nationally and evaluated.
+  The first step, information gathering, runs until mid-2027.</p>
 </article>
 
 <article class="project">

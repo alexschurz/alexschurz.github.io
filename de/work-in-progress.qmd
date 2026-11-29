@@ -14,12 +14,13 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
     <dt>Rolle</dt><dd>Projektmanager und wissenschaftliche Projektleitung, Winterthurer Institut für Gesundheitsökonomie der ZHAW</dd>
     <dt>Auftraggeber</dt><dd>Physioswiss, Schweizer Physiotherapie Verband</dd>
     <dt>Finanzierung</dt><dd>Eidgenössische Qualitätskommission (EQK), Programmdauer 2025–2034</dd>
-    <dt>Programm</dt><dd><a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Pflichtenheft der EQK (PDF)</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">Programme der EQK</a></dd>
+    <dt>Links</dt><dd><a href="https://www.zhaw.ch/de/forschung/projekt/80981" target="_blank" rel="noopener">Projektseite ZHAW</a> · <a href="https://www.bag.admin.ch/de/eqk-laufende-programme-projekte-und-studien" target="_blank" rel="noopener">Programmseite der EQK</a> · <a href="https://www.bag.admin.ch/dam/de/sd-web/PKoPyRHBbjpC/Pflichtenheft%20-%20Nationales%20Qualit%C3%A4tsentwicklungsprogramm%20in%20der%20ambulanten%20Physiotherapie.pdf" target="_blank" rel="noopener">Pflichtenheft (PDF)</a></dd>
   </dl>
-  <p>Das Programm soll in der ambulanten Physiotherapie der Schweiz eine systematische Qualitätsentwicklung aufbauen.
-  Die erste Phase bis Mitte 2027 schafft die Wissensgrundlage für die folgenden Phasen.
-  Sie umfasst relevante Krankheitsbilder, Qualitätsindikatoren, Ansätze des Qualitätsmanagements, Beispiele guter Praxis und den Stand in den Physiotherapiepraxen, unter anderem mit einer nationalen Befragung.
-  Den grössten Teil dieser Arbeitspakete bearbeitet das Team der ZHAW.</p>
+  <p>Die Eidgenössische Qualitätskommission (EQK) strebt ein Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie ausserhalb der Spitäler an, das mit den Praxispartnern entwickelt und später umgesetzt wird.
+  Gemäss Pflichtenheft definiert das Programm Bereiche mit wichtigem Handlungsbedarf, darunter die fünf bis sechs wichtigsten Krankheitsbilder.
+  Es erarbeitet messbare Ziele und evidenzbasierte Massnahmen und schätzt die Machbarkeit der Umsetzung.
+  Ist die Machbarkeit gegeben, wird ein Umsetzungspaket pilotiert, national eingeführt und evaluiert.
+  Der erste Schritt, die Informationssammlung, läuft bis Mitte 2027.</p>
 </article>
 
 <article class="project">
