@@ -49,7 +49,7 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">PhD in Rehabilitation Sciences and Physiotherapy</div>
       <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgien</div>
-      <div class="tl-logos"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
+      <div class="tl-logos"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2023–2026</div>
       <div class="tl-what">Master of Public Health (MPH)</div>
       <div class="tl-where">Universität Bern</div>
@@ -57,7 +57,7 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc Physiotherapie</div>
       <div class="tl-where">Berner Fachhochschule (BFH)</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc Physiotherapie und Staatsexamen Physiotherapie</div>
       <div class="tl-where">Technische Hochschule Rosenheim, Deutschland</div>
@@ -74,11 +74,11 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li><div class="tl-when">2024–2026</div>
       <div class="tl-what">Wissenschaftlicher Mitarbeiter</div>
       <div class="tl-where">Berner Fachhochschule</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">Doktorand</div>
       <div class="tl-where">Berner Fachhochschule und Vrije Universiteit Brussel</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">Physiotherapeut</div>
       <div class="tl-where">Medbase Bern Zentrum und PhysioMultengut, Muri bei Bern</div>

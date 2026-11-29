@@ -49,7 +49,7 @@ Teaching covers applied statistics and health economic evaluation.
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">PhD in Rehabilitation Sciences and Physiotherapy</div>
       <div class="tl-where">Vrije Universiteit Brussel (VUB), Belgium</div>
-      <div class="tl-logos"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
+      <div class="tl-logos"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2023–2026</div>
       <div class="tl-what">Master of Public Health (MPH)</div>
       <div class="tl-where">University of Bern, Switzerland</div>
@@ -57,7 +57,7 @@ Teaching covers applied statistics and health economic evaluation.
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">MSc in Physiotherapy</div>
       <div class="tl-where">Bern University of Applied Sciences (BFH), Switzerland</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2015–2019</div>
       <div class="tl-what">BSc in Physiotherapy and State Examination in Physiotherapy</div>
       <div class="tl-where">Rosenheim Technical University of Applied Sciences, Germany</div>
@@ -74,11 +74,11 @@ Teaching covers applied statistics and health economic evaluation.
   <li><div class="tl-when">2024–2026</div>
       <div class="tl-what">Research Associate</div>
       <div class="tl-where">Bern University of Applied Sciences</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"></div></li>
   <li><div class="tl-when">2022–2026</div>
       <div class="tl-what">Doctoral Researcher</div>
       <div class="tl-where">Bern University of Applied Sciences and Vrije Universiteit Brussel</div>
-      <div class="tl-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div></li>
+      <div class="tl-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div></li>
   <li><div class="tl-when">2019–2022</div>
       <div class="tl-what">Physiotherapist</div>
       <div class="tl-where">Medbase Bern Zentrum and PhysioMultengut, Muri bei Bern</div>

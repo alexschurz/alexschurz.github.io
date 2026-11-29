@@ -31,7 +31,7 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Auswertung</span><span class="badge-period">Seit 2022</span></div>
-  <div class="project-logos"><img src="assets/logos/bfh.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub.svg" alt="Vrije Universiteit Brussel"></div>
+  <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Kosten-Effektivitäts- und Kosten-Nutzwert-Analyse der BO2WL-Studie</h3>
   <dl class="facts">
     <dt>Rolle</dt><dd>Verantwortlich für die gesundheitsökonomische Evaluation</dd>
