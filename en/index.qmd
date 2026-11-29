@@ -39,9 +39,9 @@ Teaching covers applied statistics and health economic evaluation.
 
 ```{=html}
 <div class="expertise">
-  <article class="exp"><i class="bi bi-kanban" aria-hidden="true"></i><h3>Project management</h3><p>National quality programme NP-QuePT, budget responsibility of approx. CHF 3 million. Digitalisation project at Medbase.</p></article>
+  <article class="exp"><i class="bi bi-kanban" aria-hidden="true"></i><h3>Project management</h3><p>National quality programme in ambulatory physiotherapy and digitalisation project</p></article>
+  <article class="exp"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><h3>Quality measurement</h3><ul class="exp-list"><li>Definition of quality indicators</li><li>Development of a dashboard</li><li>Definition of quality development measures</li></ul></article>
   <article class="exp"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><h3>Health economics and HTA</h3><p>Cost-utility analyses, cost of illness, discrete choice experiments.</p></article>
-  <article class="exp"><i class="bi bi-clipboard2-pulse" aria-hidden="true"></i><h3>Quality measurement</h3><p>Quality indicators, dashboards, quality development measures.</p></article>
   <article class="exp"><i class="bi bi-heart-pulse" aria-hidden="true"></i><h3>Clinical practice</h3><p>Physiotherapist in orthopaedics and sports medicine.</p></article>
 </div>
 ```

@@ -192,6 +192,8 @@ a { text-underline-offset: .18em; }
   }
   h3 { font-size: 1rem; margin: .7rem 0 .35rem; hyphens: manual; overflow-wrap: normal; }
   p { font-size: .85rem; margin: 0; color: var(--muted); line-height: 1.45; }
+  .exp-list { list-style: none; padding: 0; margin: .45rem 0 0; font-size: .82rem; color: var(--ink); }
+  .exp-list li { padding: .22rem 0; border-top: 1px solid var(--line); }
 }
 
 // ---------- Skills ----------
