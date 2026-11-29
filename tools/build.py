@@ -205,11 +205,11 @@ def metrics(lang):
     f = sum(1 for p in pubmed if p["authors"] and ME.match(p["authors"][0]))
     items = {
         "en": [("NP-QuePT", "Focus: national quality programme and health economic evaluations"),
-               ("CHF 3m", "project budget\nresponsibility (approx.)"),
+               ("~CHF 3m", "project budget\nresponsibility"),
                (str(n), f"peer-reviewed publications\n({f} as first author)"),
                ("7", "Master's thesis supervisions\n(3 ongoing, 4 completed)")],
         "de": [("NP-QuePT", "Schwerpunkt: nationales Qualitätsprogramm und gesundheitsökonomische Evaluationen"),
-               ("CHF 3 Mio.", "Budgetverantwortung\nim Projekt (rund)"),
+               ("~CHF 3 Mio.", "Budgetverantwortung\nim Projekt"),
                (str(n), f"peer-reviewte Publikationen\n({f} als Erstautor)"),
                ("7", "Betreuungen von Masterarbeiten\n(3 laufend, 4 abgeschlossen)")],
     }[lang]
