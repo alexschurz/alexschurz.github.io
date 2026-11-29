@@ -7,6 +7,7 @@ project:
     - cv.qmd
     - publications.qmd
     - work-in-progress.qmd
+    - talks.qmd
 
 lang: de
 
@@ -18,6 +19,8 @@ website:
   image: assets/profile.jpg
   open-graph: true
   navbar:
+    logo: assets/logo.svg
+    logo-alt: "APS"
     left:
       - href: index.qmd
         text: "Profil"
@@ -27,6 +30,8 @@ website:
         text: "Publikationen"
       - href: work-in-progress.qmd
         text: "Laufende Projekte"
+      - href: talks.qmd
+        text: "Vorträge"
   page-footer:
     left: "© 2026 Alexander Schurz"
     right: "Publikationen wöchentlich aus PubMed · Erstellt mit Quarto"

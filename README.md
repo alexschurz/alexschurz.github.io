@@ -7,11 +7,11 @@ Published with GitHub Pages at <https://alexschurz.github.io>.
 
 | Path | Content |
 |---|---|
-| `en/`, `de/` | One Quarto project per language: About, CV, Publications, Work in progress |
-| `shared/` | Design (`light.scss`, `dark.scss`, `rules.scss`), language switch (`site.html`), photo, CV PDFs. Copied to `en/assets` and `de/assets` at build |
+| `en/`, `de/` | One Quarto project per language: About, CV, Publications, Work in progress, Talks |
+| `shared/` | Design (`light.scss`, `dark.scss`, `rules.scss`), logo «APS» (`logo.svg`, also favicon), language switch (`site.html`), photo (600 px, from the ZHAW portrait), CV PDFs. Copied to `en/assets` and `de/assets` at build |
 | `data/pubmed.json` | Publication list from PubMed (generated, do not edit) |
 | `data/manual.json` | Publications PubMed does not list: accepted articles, thesis, reports |
-| `data/profile.json` | Contact buttons (e-mail, ORCID, LinkedIn, GitHub, ZHAW). Empty value hides the button |
+| `data/profile.json` | Contact buttons (ZHAW and personal e-mail, ORCID, LinkedIn, GitHub, ZHAW, Google Scholar). Empty value hides the button |
 | `tools/` | `pubmed_update.py`, `build.py`, `cv_web.py` |
 
 ## Common tasks

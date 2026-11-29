@@ -30,7 +30,7 @@ T = {
         "full": "Full text (PMC)",
         "tags": {"Systematic Review": "Systematic review", "Meta-Analysis": "Meta-analysis",
                  "Clinical Trial Protocol": "Protocol", "dce": "Discrete choice experiment"},
-        "mail_work": "ZHAW e-mail", "mail_private": "Private e-mail", "zhaw": "ZHAW profile",
+        "mail_work": "ZHAW e-mail", "mail_private": "Personal e-mail", "zhaw": "ZHAW profile",
         "open": "Open",
     },
     "de": {
@@ -164,6 +164,8 @@ def links(lang):
         b.append(f'<a class="hero-btn" href="{esc(p["linkedin"])}" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>')
     if p.get("github"):
         b.append(f'<a class="hero-btn" href="{esc(p["github"])}" target="_blank" rel="noopener"><i class="bi bi-github"></i><span>GitHub</span></a>')
+    if p.get("scholar"):
+        b.append(f'<a class="hero-btn" href="{esc(p["scholar"])}" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i><span>Google Scholar</span></a>')
     if p.get("zhaw"):
         b.append(f'<a class="hero-btn" href="{esc(p["zhaw"])}" target="_blank" rel="noopener"><i class="bi bi-building"></i><span>{esc(t["zhaw"])}</span></a>')
     return '<div class="hero-links">' + "".join(b) + "</div>"

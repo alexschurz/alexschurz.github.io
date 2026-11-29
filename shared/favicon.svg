@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#1d6a7e"/><text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#fbfaf7">AS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="APS">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23819a"/>
+      <stop offset="1" stop-color="#14506a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="12" fill="none" stroke="#fbfaf7" stroke-opacity=".28" stroke-width="1.2"/>
+  <text x="31" y="41.5" text-anchor="middle" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-weight="700" font-size="25" letter-spacing="-1.2" fill="#fbfaf7">AP<tspan fill="#f0b48c">S</tspan></text>
+  <rect x="17" y="46.5" width="30" height="1.6" rx=".8" fill="#f0b48c"/>
+</svg>

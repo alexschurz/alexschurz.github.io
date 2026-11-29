@@ -35,5 +35,17 @@ Current projects and analyses that have not yet been published.
   The cost-effectiveness and cost-utility results are being prepared for publication.</p>
 </article>
 
+
+<article class="project">
+  <div class="project-head"><span class="badge-status">Under review</span><span class="badge-period">BMC Public Health</span></div>
+  <h3>Trial-based economic evaluations of lifestyle interventions compared to usual care in individuals with a musculoskeletal disorder: a systematic review</h3>
+  <dl class="facts">
+    <dt>Role</dt><dd>First author</dd>
+    <dt>Status</dt><dd>Revised manuscript submitted in November 2026</dd>
+  </dl>
+  <p>The review summarises trial-based cost-effectiveness and cost-utility analyses of lifestyle interventions in addition to usual care, compared to usual care alone, in individuals with a musculoskeletal disorder.
+  It is part of the doctoral thesis and complements the earlier review on weight reduction interventions (<a href="https://doi.org/10.1186/s12891-024-07861-9" target="_blank" rel="noopener">BMC Musculoskeletal Disorders 2024</a>).</p>
+</article>
+
 </div>
 ```

@@ -226,6 +226,14 @@ a { text-underline-offset: .18em; }
   &:hover { border-color: var(--accent); }
 }
 
+// ---------- Talks ----------
+.talks { margin-top: 1.2rem; }
+.talk { border-left-color: var(--accent-2); }
+.talk-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .45rem; }
+
+// ---------- Logo ----------
+.navbar-logo { max-height: 34px; margin-right: .2rem; }
+
 // ---------- CV ----------
 .cv-bar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0 1.2rem; }
 .cv-frame {
@@ -239,6 +247,8 @@ a { text-underline-offset: .18em; }
 
 // ---------- Small screens ----------
 h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+.hero-name { hyphens: manual; overflow-wrap: normal; }
+@media (max-width: 991.98px) { .navbar-title { display: none; } }
 .lang-switch-sm { margin: 0 .4rem 0 0; font-size: .72rem; a { padding: .1rem .45rem; } }
 
 @media (max-width: 767.98px) {
