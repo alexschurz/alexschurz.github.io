@@ -34,7 +34,7 @@ Current projects and articles that are not yet published.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Analysis</span><span class="badge-period">Since 2022</span></div>
-  <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
+  <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/supsi.svg" alt="SUPSI"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Cost-effectiveness and cost-utility analysis of the BO2WL trial</h3>
   <dl class="facts">
     <dt>Context</dt><dd>Evidence on the cost-effectiveness of lifestyle interventions for individuals with overweight or obesity and chronic low back pain is limited.</dd>

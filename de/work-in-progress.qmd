@@ -34,7 +34,7 @@ Laufende Projekte und noch nicht publizierte Artikel.
 
 <article class="project">
   <div class="project-head"><span class="badge-status">Auswertung</span><span class="badge-period">Seit 2022</span></div>
-  <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
+  <div class="project-logos"><img src="assets/logos/bfh-brand.png" alt="Bern University of Applied Sciences"><img src="assets/logos/supsi.svg" alt="SUPSI"><img src="assets/logos/vub-brand.svg" alt="Vrije Universiteit Brussel"></div>
   <h3>Kosten-Effektivitäts- und Kosten-Nutzwert-Analyse der BO2WL-Studie</h3>
   <dl class="facts">
     <dt>Ausgangslage</dt><dd>Zur Kosteneffektivität von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen Rückenschmerzen gibt es wenig Evidenz.</dd>
