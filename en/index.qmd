@@ -7,7 +7,7 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
   <img class="hero-photo" src="assets/profile.jpg" alt="Portrait of Alexander Schurz">
   <div>
     <p class="hero-kicker"><span class="nw">Health economist</span> · <span class="nw">Public health researcher</span> · <span class="nw">Physiotherapist</span></p>
-    <h1 class="hero-name">Dr Alexander Philipp Schurz</h1>
+    <h1 class="hero-name">Alexander Philipp Schurz<span class="postnominals">, PhD, MPH, PT</span></h1>
     <p class="hero-role">Project Manager and Lecturer<br>
     Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW)</p>
 ```
@@ -97,6 +97,6 @@ Teaching covers applied statistics and health economic evaluation.
 </ul>
 <dl class="facts skills-facts">
   <dt>Languages</dt><dd>German (native), English (C1, Cambridge), French (B1)</dd>
-  <dt>Research compliance</dt><dd>Good Clinical Practice (GCP), basic and advanced training</dd>
+  <dt>Research compliance</dt><dd>Good Clinical Practice (GCP), basic and advanced training (2021)</dd>
 </dl>
 ```

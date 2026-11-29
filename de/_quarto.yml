@@ -20,7 +20,7 @@ website:
   open-graph: true
   navbar:
     logo: assets/logo.svg
-    logo-alt: "APS"
+    logo-alt: "AS"
     left:
       - href: index.qmd
         text: "Profil"
@@ -34,7 +34,7 @@ website:
         text: "Vorträge"
   page-footer:
     left: "© 2026 Alexander Schurz"
-    center: '<img src="assets/logo.svg" alt="APS" class="footer-logo">'
+    center: '<img src="assets/logo.svg" alt="AS" class="footer-logo">'
     right: "Publikationen wöchentlich aus PubMed · Erstellt mit Quarto"
 
 format:
