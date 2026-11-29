@@ -35,5 +35,15 @@
       "year": "2024",
       "url": "https://physioswiss.ch/wp-content/uploads/sites/1/physioswiss_endbericht_bfh_september_2024_de.pdf"
     }
+  ],
+  "wip_until_pubmed": [
+    {
+      "card": "sr2",
+      "match": "trial-based economic evaluations of lifestyle interventions"
+    },
+    {
+      "card": "dce",
+      "match": "patients' preferences for lifestyle interventions"
+    }
   ]
 }

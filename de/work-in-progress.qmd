@@ -46,30 +46,14 @@ Aktuelle Projekte und Analysen, die noch nicht publiziert sind.
 </article>
 
 
-<article class="project">
-  <div class="project-head"><span class="badge-status">In Begutachtung</span><span class="badge-period">BMC Public Health</span></div>
-  <h3>Trial-based economic evaluations of lifestyle interventions compared to usual care in individuals with a musculoskeletal disorder: a systematic review</h3>
-  <dl class="facts">
-    <dt>Rolle</dt><dd>Erstautor</dd>
-    <dt>Stand</dt><dd>Überarbeitetes Manuskript im November 2026 eingereicht</dd>
-  </dl>
-  <p>Die Übersichtsarbeit fasst studienbasierte Kosten-Effektivitäts- und Kosten-Nutzwert-Analysen von Lebensstilinterventionen bei Personen mit muskuloskelettalen Erkrankungen zusammen.
-  Verglichen wird jeweils eine Lebensstilintervention zusätzlich zur üblichen Versorgung mit der üblichen Versorgung allein.
-  Die Arbeit ist Teil der Dissertation und ergänzt die frühere Übersicht zu Interventionen zur Gewichtsreduktion (<a href="https://doi.org/10.1186/s12891-024-07861-9" target="_blank" rel="noopener">BMC Musculoskeletal Disorders 2024</a>).</p>
-</article>
+```
+{{< include _wip_sr2.html >}}
+```{=html}
 
 
-<article class="project">
-  <div class="project-head"><span class="badge-status">Angenommen</span><span class="badge-period">Swiss Medical Weekly</span></div>
-  <h3>Patients' preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain: a discrete choice experiment</h3>
-  <dl class="facts">
-    <dt>Rolle</dt><dd>Erstautor</dd>
-    <dt>Stand</dt><dd>Zur Publikation in Swiss Medical Weekly angenommen (2026)</dd>
-    <dt>Autor:innen</dt><dd><strong class="me">Schurz AP</strong>, Deliens T, Liechti M, Clijsen R, Taeymans J, Lutz N</dd>
-  </dl>
-  <p>Das Discrete-Choice-Experiment (DCE) untersuchte Präferenzen für Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen Rückenschmerzen.
-  Es ist Teil der Dissertation und des <a href="https://www.bfh.ch/de/forschung/forschungsprojekte/2024-221-697-872/" target="_blank" rel="noopener">BFH-Projekts zu Präferenzen für Lebensstiländerungen</a>.</p>
-</article>
+```
+{{< include _wip_dce.html >}}
+```{=html}
 
 </div>
 ```

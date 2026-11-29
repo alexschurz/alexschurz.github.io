@@ -26,6 +26,7 @@ python3 tools/cv_web.py          # CV PDFs from sczx-personal/CV, without phone 
 - **Namesake in PubMed:** add the PMID to `EXCLUDE_PMIDS` in `tools/pubmed_update.py`.
 - **CV changes:** edit the CV in sczx-personal, run `tools/cv_web.py`, commit the PDFs in `shared/`. The script stops if a phone number, postal address or birth date is found.
 - **Text changes:** edit `en/*.qmd` and `de/*.qmd` together.
+- **Accepted or submitted articles** have a card under Work in progress (`cards/en|de/<name>.html`, listed in `data/manual.json` → `wip_until_pubmed`). The card disappears automatically at the next build once PubMed lists an article whose title contains `match`.
 
 ## Publishing
 

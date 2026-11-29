@@ -186,6 +186,12 @@ def prepare():
         shutil.copytree(ROOT / "shared", assets)
         (proj / "_links.html").write_text(f"```{{=html}}\n{links(lang)}\n```\n")
         (proj / "_publications.html").write_text(f"```{{=html}}\n{publications(lang)}\n```\n")
+        # Work in progress: a card disappears as soon as PubMed lists the article (data/manual.json, wip_until_pubmed)
+        titles = " | ".join(p["title"].lower() for p in json.loads((ROOT / "data" / "pubmed.json").read_text()))
+        for w in json.loads((ROOT / "data" / "manual.json").read_text()).get("wip_until_pubmed", []):
+            card = (ROOT / "cards" / lang / f"{w['card']}.html").read_text()
+            shown = w["match"].lower() not in titles
+            (proj / f"_wip_{w['card']}.html").write_text(f"```{{=html}}\n{card}```\n" if shown else "")
 
 
 def render():

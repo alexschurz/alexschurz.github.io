@@ -34,6 +34,7 @@ website:
         text: "Vorträge"
   page-footer:
     left: "© 2026 Alexander Schurz"
+    center: '<img src="assets/logo.svg" alt="APS" class="footer-logo">'
     right: "Publikationen wöchentlich aus PubMed · Erstellt mit Quarto"
 
 format:

@@ -45,29 +45,14 @@ Current projects and analyses that have not yet been published.
 </article>
 
 
-<article class="project">
-  <div class="project-head"><span class="badge-status">Under review</span><span class="badge-period">BMC Public Health</span></div>
-  <h3>Trial-based economic evaluations of lifestyle interventions compared to usual care in individuals with a musculoskeletal disorder: a systematic review</h3>
-  <dl class="facts">
-    <dt>Role</dt><dd>First author</dd>
-    <dt>Status</dt><dd>Revised manuscript submitted in November 2026</dd>
-  </dl>
-  <p>The review summarises trial-based cost-effectiveness and cost-utility analyses of lifestyle interventions in addition to usual care, compared to usual care alone, in individuals with a musculoskeletal disorder.
-  It is part of the doctoral thesis and complements the earlier review on weight reduction interventions (<a href="https://doi.org/10.1186/s12891-024-07861-9" target="_blank" rel="noopener">BMC Musculoskeletal Disorders 2024</a>).</p>
-</article>
+```
+{{< include _wip_sr2.html >}}
+```{=html}
 
 
-<article class="project">
-  <div class="project-head"><span class="badge-status">Accepted</span><span class="badge-period">Swiss Medical Weekly</span></div>
-  <h3>Patients' preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain: a discrete choice experiment</h3>
-  <dl class="facts">
-    <dt>Role</dt><dd>First author</dd>
-    <dt>Status</dt><dd>Accepted for publication in Swiss Medical Weekly (2026)</dd>
-    <dt>Authors</dt><dd><strong class="me">Schurz AP</strong>, Deliens T, Liechti M, Clijsen R, Taeymans J, Lutz N</dd>
-  </dl>
-  <p>The discrete choice experiment (DCE) examined preferences for lifestyle interventions in individuals with overweight or obesity and chronic low back pain.
-  It is part of the PhD thesis and of the <a href="https://www.bfh.ch/en/research/research-projects/2024-221-697-872/" target="_blank" rel="noopener">BFH project on preferences for lifestyle changes</a>.</p>
-</article>
+```
+{{< include _wip_dce.html >}}
+```{=html}
 
 </div>
 ```

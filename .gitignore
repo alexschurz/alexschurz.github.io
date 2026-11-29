@@ -7,3 +7,4 @@ _site/
 .quarto/
 .DS_Store
 __pycache__/
+*/_wip_*.html
