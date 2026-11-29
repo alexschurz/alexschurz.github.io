@@ -94,8 +94,6 @@ Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
   <li class="app"><img src="assets/apps/vscode.svg" alt=""><span>VS Code</span></li>
   <li class="app"><img src="assets/apps/github.svg" alt=""><span>GitHub</span></li>
   <li class="app"><i class="bi bi-microsoft"></i><span>Microsoft Office</span></li>
-  <li class="app"><img src="assets/apps/rstudio.svg" alt=""><span>RStudio</span></li>
-  <li class="app"><img src="assets/apps/latex.svg" alt=""><span>LaTeX</span></li>
 </ul>
 <dl class="facts skills-facts">
   <dt>Sprachen</dt><dd>Deutsch (Muttersprache), Englisch (C1, Cambridge), Französisch (B1)</dd>

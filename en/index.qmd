@@ -94,8 +94,6 @@ Teaching covers applied statistics and health economic evaluation.
   <li class="app"><img src="assets/apps/vscode.svg" alt=""><span>VS Code</span></li>
   <li class="app"><img src="assets/apps/github.svg" alt=""><span>GitHub</span></li>
   <li class="app"><i class="bi bi-microsoft"></i><span>Microsoft Office</span></li>
-  <li class="app"><img src="assets/apps/rstudio.svg" alt=""><span>RStudio</span></li>
-  <li class="app"><img src="assets/apps/latex.svg" alt=""><span>LaTeX</span></li>
 </ul>
 <dl class="facts skills-facts">
   <dt>Languages</dt><dd>German (native), English (C1, Cambridge), French (B1)</dd>
