@@ -204,13 +204,13 @@ def metrics(lang):
     n = len(pubmed)
     f = sum(1 for p in pubmed if p["authors"] and ME.match(p["authors"][0]))
     items = {
-        "en": [("Focus", "national quality programme and health economic evaluations"),
-               ("~CHF 3m", "project budget\nresponsibility"),
-               (str(n), f"peer-reviewed publications\n({f} as first author)"),
+        "en": [("Focus", "National quality programme and health economic evaluations"),
+               ("~CHF 3m", "Project budget\nresponsibility"),
+               (str(n), f"Peer-reviewed publications\n({f} as first author)"),
                ("7", "Master's thesis supervisions\n(3 ongoing, 4 completed)")],
-        "de": [("Schwerpunkt", "nationales Qualitätsprogramm und gesundheitsökonomische Evaluationen"),
+        "de": [("Schwerpunkt", "Nationales Qualitätsprogramm und gesundheitsökonomische Evaluationen"),
                ("~CHF 3 Mio.", "Budgetverantwortung\nim Projekt"),
-               (str(n), f"peer-reviewte Publikationen\n({f} als Erstautor)"),
+               (str(n), f"Peer-reviewte Publikationen\n({f} als Erstautor)"),
                ("7", "Betreuungen von Masterarbeiten\n(3 laufend, 4 abgeschlossen)")],
     }[lang]
     cells = "".join(f'<div class="metric"><span class="metric-num">{esc(a)}</span><span class="metric-lab">{esc(b).replace(chr(10), "<br>")}</span></div>' for a, b in items)
