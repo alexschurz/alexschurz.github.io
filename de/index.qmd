@@ -23,17 +23,18 @@ pagetitle: "Alexander Schurz – Gesundheitsökonom und Physiotherapeut"
 
 ## Profil
 
-[Gesundheitsökonom und Physiotherapeut.
-Projektmanager und Dozent am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW, tätig im Nationalen Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK).]{.lead-text}
+[Projektmanager und Dozent am Winterthurer Institut für Gesundheitsökonomie (WIG) der ZHAW.
+Projektmanager im Nationalen Qualitätsentwicklungsprogramm in der ambulanten Physiotherapie (NP-QuePT) im Auftrag von Physioswiss, finanziert von der Eidgenössischen Qualitätskommission (EQK), mit einer Budgetverantwortung von rund CHF 3 Mio.]{.lead-text}
 
-Die Forschungsschwerpunkte sind Management im Gesundheitswesen, gesundheitsökonomische Evaluationen, Discrete-Choice-Experimente und Lebensstilinterventionen.
+Zu den Aufgaben gehören die Planung und Steuerung der wissenschaftlichen Arbeiten, Budgetkontrolle und Berichterstattung sowie die Abstimmung mit Physioswiss und den Partnerinstitutionen.
+Zuvor Projektkoordination Digitalisierung bei Medbase Bern Zentrum, neben der Tätigkeit als Physiotherapeut.
 
+Hintergrund in Gesundheitsökonomie, Public Health und Physiotherapie.
 Die [Dissertation](assets/PhD_thesis_Schurz_2026.pdf) an der Vrije Universiteit Brussel (2022–2026) untersuchte gesundheitsökonomische Aspekte von Lebensstilinterventionen bei Personen mit Übergewicht oder Adipositas und chronischen unspezifischen Rückenschmerzen.
 Sie war in die [Back Pain Overweight Obesity Weight Loss Studie (BO2WL)](https://www.bfh.ch/de/forschung/referenzprojekte/intervention-bei-uebergewicht/) eingebettet, eine internationale randomisierte kontrollierte Studie in der Schweiz und in Belgien.
 
-Weitere Arbeitsfelder sind Projektmanagement und Management im Gesundheitswesen.
-
-Lehre in angewandter Statistik und gesundheitsökonomischer Evaluation.
+Die Forschungsschwerpunkte sind Management im Gesundheitswesen, gesundheitsökonomische Evaluationen, Discrete-Choice-Experimente und Lebensstilinterventionen.
+Die Lehre umfasst angewandte Statistik und gesundheitsökonomische Evaluation sowie die Betreuung von Masterarbeiten.
 
 ## Fachgebiete
 

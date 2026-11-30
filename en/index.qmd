@@ -23,17 +23,18 @@ pagetitle: "Alexander Schurz – Health economist and physiotherapist"
 
 ## About
 
-[Health economist and physiotherapist.
-Project manager and lecturer at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW), within the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC).]{.lead-text}
+[Project manager and lecturer at the Winterthur Institute of Health Economics (WIG), Zurich University of Applied Sciences (ZHAW).
+Project manager in the National Quality Development Programme in Outpatient Physiotherapy (NP-QuePT), commissioned by Physioswiss and funded by the Federal Quality Commission (FQC), with budget responsibility of approx. CHF 3 million.]{.lead-text}
 
-Research focuses on healthcare management, health economic evaluations, discrete choice experiments and lifestyle interventions.
+Responsibilities include planning and steering the scientific work, budget control and reporting, and coordination with Physioswiss and the partner institutions.
+Earlier project coordinator for digitalisation at Medbase Bern Zentrum, alongside clinical work as a physiotherapist.
 
+Background in health economics, public health and physiotherapy.
 The [PhD thesis](assets/PhD_thesis_Schurz_2026.pdf) at the Vrije Universiteit Brussel (2022–2026) examined the health economic aspects of lifestyle interventions in individuals with overweight or obesity and chronic non-specific low back pain.
 It was embedded in the [Back Pain Overweight Obesity Weight Loss (BO2WL) trial](https://www.bfh.ch/en/research/reference-projects/lifestyle-intervention/), an international randomised controlled trial in Switzerland and Belgium.
 
-Further areas of work are project management and healthcare management.
-
-Teaching covers applied statistics and health economic evaluation.
+Research focuses on healthcare management, health economic evaluations, discrete choice experiments and lifestyle interventions.
+Teaching covers applied statistics and health economic evaluation, including the supervision of Master's theses.
 
 ## Expertise
 
